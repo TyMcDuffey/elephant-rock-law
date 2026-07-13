@@ -1,0 +1,111 @@
+---
+// The signature element: a working Missouri mechanic's-lien deadline calculator.
+// Educational only — deadlines vary by claimant role and required notices.
+---
+
+<aside class="clock" aria-label="Missouri mechanic's lien deadline calculator">
+  <span class="clock-label">Free tool · No email required</span>
+  <h3>The Lien Clock</h3>
+  <p class="lede">
+    Unpaid on a job? Missouri gives you six months. Enter your last day of labor or materials and
+    watch the Chapter 429 clock run.
+  </p>
+  <form id="lienForm">
+    <label for="lastDay">Last day of labor or materials</label>
+    <input type="date" id="lastDay" name="lastDay" required />
+    <button type="submit">Run the clock</button>
+  </form>
+  <div class="clock-result" id="clockResult" aria-live="polite">
+    <div class="deadline-row">
+      <div class="k">Lien statement deadline · RSMo 429.080</div>
+      <div class="v" id="fileDeadline">—</div>
+      <span class="days-chip" id="daysChip">—</span>
+    </div>
+    <div class="deadline-row">
+      <div class="k">Enforcement suit deadline if filed that day · RSMo 429.170</div>
+      <div class="v" id="suitDeadline">—</div>
+    </div>
+  </div>
+  <p class="clock-fine">
+    Educational estimate only. Deadlines shift with your role on the job (original contractor vs.
+    sub), required notices, and the facts. Using this tool does not create an attorney-client
+    relationship. When in doubt, act early.
+  </p>
+</aside>
+
+<style>
+  .clock{
+    background:var(--ink); color:var(--paper); padding:1.6rem 1.5rem 1.4rem;
+    border-top:6px solid var(--water);
+  }
+  .clock-label{font-family:var(--mono); font-size:.7rem; letter-spacing:.16em; text-transform:uppercase; color:#B9B2A6; display:block;}
+  .clock h3{font-family:var(--display); font-weight:800; font-size:1.45rem; margin:.4rem 0 .35rem; color:var(--paper);}
+  .clock p.lede{font-size:.92rem; color:#CFC9BD; line-height:1.5;}
+  .clock form{margin-top:1.1rem; display:flex; flex-direction:column; gap:.7rem;}
+  .clock label{font-family:var(--mono); font-size:.74rem; letter-spacing:.08em; text-transform:uppercase; color:#B9B2A6;}
+  .clock input[type="date"]{
+    font-family:var(--mono); font-size:1rem; padding:.7rem .8rem;
+    background:var(--paper); color:var(--ink); border:none; width:100%;
+  }
+  .clock button{
+    font-family:var(--mono); font-size:.86rem; letter-spacing:.05em;
+    padding:.8rem 1rem; background:var(--water); color:#fff; border:none; cursor:pointer;
+    transition:background .15s;
+  }
+  .clock button:hover{background:var(--water-deep);}
+  .clock-result{margin-top:1.1rem; display:none;}
+  .clock-result.show{display:block;}
+  .deadline-row{border-top:1px solid #3A352E; padding:.75rem 0;}
+  .deadline-row .k{font-family:var(--mono); font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:#B9B2A6;}
+  .deadline-row .v{font-family:var(--display); font-weight:800; font-size:1.25rem; margin-top:.15rem;}
+  .days-chip{
+    display:inline-block; margin-top:.35rem; font-family:var(--mono); font-size:.75rem;
+    padding:.2rem .55rem; background:var(--water); color:#fff;
+  }
+  .days-chip.tight{background:var(--oxide);}
+  .clock-fine{font-family:var(--mono); font-size:.66rem; line-height:1.55; color:#8F887B; margin-top:1rem;}
+</style>
+
+<script>
+  const form = document.getElementById('lienForm');
+  const result = document.getElementById('clockResult');
+  const fileEl = document.getElementById('fileDeadline');
+  const suitEl = document.getElementById('suitDeadline');
+  const chip = document.getElementById('daysChip');
+
+  function addMonths(date, n) {
+    const d = new Date(date.getTime());
+    const day = d.getDate();
+    d.setMonth(d.getMonth() + n);
+    if (d.getDate() !== day) d.setDate(0); // clamp to end of month
+    return d;
+  }
+  function fmt(d) {
+    return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+  }
+
+  form?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const raw = document.getElementById('lastDay').value;
+    if (!raw) return;
+    const [y, m, dd] = raw.split('-').map((x) => parseInt(x, 10));
+    const last = new Date(y, m - 1, dd);
+    const fileBy = addMonths(last, 6);
+    const suitBy = addMonths(fileBy, 6);
+
+    fileEl.textContent = fmt(fileBy);
+    suitEl.textContent = fmt(suitBy);
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    const days = Math.ceil((fileBy - today) / 86400000);
+    if (days < 0) {
+      chip.textContent = 'FILING WINDOW LIKELY CLOSED — GET ADVICE ANYWAY';
+      chip.classList.add('tight');
+    } else {
+      chip.textContent = days + (days === 1 ? ' DAY' : ' DAYS') + ' LEFT TO FILE';
+      chip.classList.toggle('tight', days <= 30);
+    }
+    result.classList.add('show');
+  });
+</script>

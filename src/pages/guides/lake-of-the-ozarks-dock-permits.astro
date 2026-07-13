@@ -1,0 +1,152 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Dock Permits, Ameren, and Shoreline Disputes at Lake of the Ozarks: The Plain-English Guide',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Ameren Missouri shoreline management, dock permits, and shoreline disputes at Lake of the Ozarks',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Do I need a permit for a dock at Lake of the Ozarks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. Every dock at Lake of the Ozarks requires a permit from Ameren Missouri, which manages the shoreline under its federal FERC license. Building without one carries a $2,000 charge plus enforcement costs including attorney fees.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Who owns the shoreline at Lake of the Ozarks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Ameren Missouri controls the shoreline within its federal project boundary — generally up to the 662-foot elevation contour — under its FERC license for the Osage Project (Bagnell Dam). Lakefront owners hold their land subject to that boundary.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What happens if I buy a house with an unpermitted dock?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The problem transfers with the property. Ameren permits do not follow the deed automatically — a transfer must be processed (a $100 fee), and an unpermitted or non-compliant dock can mean a $2,000 charge, required modifications, or removal, all inherited by the new owner.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Dock Permits, Ameren & Shoreline Disputes at Lake of the Ozarks — The Plain-English Guide"
+  description="Every dock at Lake of the Ozarks needs an Ameren permit — the shoreline sits inside a federal project boundary at the 662-foot contour. Permits, transfers at closing, the $2,000 enforcement fee, encroachment fights, and what the 2025 Denali Summit case means."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Shoreline · Updated July 13, 2026</span>
+      <h1>Docks, Ameren, and the line everything at the Lake is drawn from.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        Yes — every dock at Lake of the Ozarks needs a permit from Ameren Missouri, because the
+        shoreline itself sits inside a federal project boundary that Ameren manages under its FERC
+        license. That single fact drives most of the property fights at the Lake, and almost nobody
+        explains it before closing. This guide does.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Lake of the Ozarks shoreline regulation, not advice about your
+        dock, deal, or dispute. Ameren's rules and fees change — verify current requirements on
+        Ameren's Shoreline Management pages before acting.
+      </div>
+
+      <h2>Who owns the shoreline at Lake of the Ozarks?</h2>
+      <p>
+        Ameren Missouri controls it. The Lake exists because of Bagnell Dam, and the dam operates
+        under a Federal Energy Regulatory Commission license (the Osage Project, FERC No. 459).
+        That license makes Ameren responsible for all 1,150 miles of shoreline and the lands inside
+        the project boundary — generally up to the <strong>662-foot elevation contour</strong>.
+        Practically: your deed may run to the water, but what you can build, dig, or anchor at the
+        waterline is governed by Ameren's Shoreline Management Plan, not just your title. The
+        waterline is a regulatory line before it's a scenic one.
+      </p>
+
+      <h2>Do I need a permit for a dock at Lake of the Ozarks?</h2>
+      <p>
+        <strong>Yes — every dock, without exception</strong>, plus seawalls, boat ramps, and most
+        shoreline modifications. Permit volume tells the story: applications have grown from about
+        900 a year in 1990 to more than 3,000 annually. The processing fee for a new dock or
+        modification runs $550, and the enforcement schedule is blunt: <strong>failure to obtain a
+        permit, $2,000; failure to comply with permit conditions, $2,000</strong> — plus, per
+        Ameren's own terms, all enforcement costs including attorney fees and interest. An
+        unpermitted dock isn't a paperwork oversight; it's a standing liability bolted to the
+        property.
+      </p>
+
+      <h2>The trap inside every lakefront closing: the permit transfer</h2>
+      <p>
+        Dock permits do not follow the deed automatically. When lakefront property changes hands,
+        the permit must be transferred — a $100 fee and its own paperwork — and the transfer is the
+        moment non-compliance surfaces. Buy a place with a dock that was widened without approval,
+        moved, or never permitted at all, and you inherit the problem at the exact moment you have
+        the least leverage to make the seller fix it. The fix is boring and cheap:
+        <strong>make the permit part of the contract</strong> — demand the permit paperwork, verify
+        compliance and the transfer before closing, and price any gap into the deal.
+        <a href="/guides/lake-of-the-ozarks-real-estate-attorney/">More on what a legal read of a
+        Lake contract covers.</a>
+      </p>
+
+      <h2>Where the fights actually happen</h2>
+      <p>
+        <strong>Frontage and encroachment.</strong> Docks sit on the water in front of somebody's
+        shoreline, and when a dock drifts, expands, or gets rebuilt partly in front of a neighbor's
+        frontage, the fight is part property law, part Ameren permitting, and all emotion.
+        <strong>Access and easements.</strong> Second-tier owners reaching the water across
+        first-tier land need recorded rights, not neighborly memory — community docks and shared
+        walkways generate a steady stream of disputes when properties change hands.
+        <strong>Ameren enforcement.</strong> Structures out of compliance with the Shoreline
+        Management Plan can face modification or removal demands backed by the fee schedule above.
+        These fights are live in the courts: in October 2025, the Eighth Circuit vacated a
+        preliminary injunction in <em>Denali Summit, LLC v. Union Electric Co.</em> — an
+        easement-and-dock dispute against Ameren — sending the parties back to litigate the merits.
+        The takeaway isn't the holding; it's that shoreline rights at this Lake are contested
+        enough to reach a federal appeals court.
+      </p>
+
+      <h2>If you're staring at a shoreline problem right now</h2>
+      <p>
+        Order of operations: pull the permit file (Ameren can confirm what's actually permitted at
+        the property), get a current survey if the fight involves frontage or boundaries, put
+        nothing in writing to the other side while angry, and get the paperwork in front of a
+        Missouri-licensed real estate attorney before responding to any enforcement letter. Most
+        shoreline disputes settle on the documents — the permit file and the survey usually decide
+        who's standing on rock and who's standing on water.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Buying lakefront this year?</span>
+        The permit-transfer check belongs in every lakefront contract. A Missouri-licensed real
+        estate attorney can run it today; when this practice opens in 2027, it will be a line item
+        on a <a href="/#rates">published flat-fee rate card</a>. The <a href="/#letter">Launch
+        Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Fee figures and boundary details are
+        drawn from Ameren's published Shoreline Management materials and public court records —
+        verify current requirements directly with Ameren before acting. Not legal advice; no
+        attorney-client relationship. The choice of a lawyer is an important decision and should
+        not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

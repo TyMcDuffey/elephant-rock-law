@@ -1,0 +1,138 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'How the Missouri Expungement Petition Process Works, Step by Step',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'The Missouri expungement petition process under RSMo 610.140',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Where do I file an expungement petition in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'In the circuit court of the county where the offense was charged — not where you live now. Each separate county of charge requires its own petition.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How long does expungement take in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The statute gives the court six months to rule; in practice, uncontested cases commonly resolve in roughly 90 to 120 days from filing.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="How Missouri Expungement Works: The Petition Process, Step by Step"
+  description="The Missouri expungement petition process under RSMo 610.140 in plain English: where to file, who gets notified, the 30-day objection window, the hearing, and the 90–120 day realistic timeline."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · Process · Updated July 13, 2026</span>
+      <h1>How the Missouri expungement petition actually works.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        A Missouri expungement petition is filed in the circuit court of the county where the case
+        happened, notice goes to the prosecutor and every listed agency, objectors get thirty days,
+        and a judge decides — the statute allows six months, and uncontested cases commonly resolve
+        in ninety to one hundred twenty days.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about the process under RSMo §610.140, not advice about your case.
+        <a href="/expungement/eligibility/">Confirm eligibility first</a> — a petition for an
+        excluded offense wastes the filing fee and your time.
+      </div>
+
+      <h2>Where do I file an expungement in Missouri?</h2>
+      <p>
+        In the circuit court of <strong>the county where the offense was charged</strong> — not the
+        county where you live now. A record with cases in three counties means three petitions in
+        three courthouses, each with its own filing fee. This venue rule is why "statewide" flat-fee
+        expungement services still have to know their way around individual county practices.
+      </p>
+
+      <h2>The process, step by step</h2>
+      <ol>
+        <li>
+          <strong>Pull your record and verify the details.</strong> Case numbers, exact charges,
+          dispositions, and sentence-completion dates — from Case.net and, where needed, a Highway
+          Patrol criminal record check. Petitions fail on wrong details more often than wrong law.
+        </li>
+        <li>
+          <strong>Draft the petition.</strong> It must name every entity holding the records —
+          court, prosecutor, arresting agency, Highway Patrol repository — and list each offense to
+          be expunged.
+        </li>
+        <li>
+          <strong>File and pay.</strong> The statutory surcharge is $250 (waivable for indigency),
+          plus the county's civil filing costs. <a href="/expungement/costs/">Full cost breakdown
+          here.</a>
+        </li>
+        <li>
+          <strong>Notice and the thirty-day window.</strong> The prosecutor and named agencies are
+          served; they have thirty days to object. No objection often means no hearing fight —
+          some counties grant clean petitions on the papers.
+        </li>
+        <li>
+          <strong>The hearing.</strong> If there's an objection or the judge wants one, you appear
+          and the court weighs the statutory criteria — time passed, conduct since, and whether
+          your circumstances warrant relief. For eligible offenses with clean records, the statute
+          leans toward granting.
+        </li>
+        <li>
+          <strong>The order and the cleanup.</strong> The court must rule within six months of
+          filing. A granted order goes to every named agency, which then seals its copy of the
+          record. Keep a certified copy of the order forever — it's your proof if a stale database
+          resurfaces the entry.
+        </li>
+      </ol>
+
+      <h2>How long does expungement take in Missouri?</h2>
+      <p>
+        The statute gives courts <strong>six months</strong> to rule. In practice, uncontested
+        petitions commonly resolve in <strong>ninety to one hundred twenty days</strong> from
+        filing — faster in counties that rule on the papers, slower where a hearing gets set.
+        Multi-county records run on parallel clocks, one per courthouse.
+      </p>
+
+      <h2>Petition vs. waiting for the automatic system</h2>
+      <p>
+        If your record is inside the Clean Slate law's automatic lane and nothing urgent rides on
+        it, patience may be free. If it isn't — or you can't wait for a state rollout — this
+        process is the road. <a href="/expungement/clean-slate/">Here's exactly what the automatic
+        system covers.</a>
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If deadlines are pressing</span>
+        A Missouri-licensed attorney can file today. If you can wait, the
+        <a href="/#letter">Launch Letter</a> is one email when flat-fee expungement work opens here
+        in 2027.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. County procedures vary; verify local
+        practice before filing. Not legal advice; no attorney-client relationship. The choice of a
+        lawyer is an important decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

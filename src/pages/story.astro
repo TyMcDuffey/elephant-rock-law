@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Four Generations in the Ground — The Story · Elephant Rock Law"
+  description="The original Linn Creek is under the Lake. My family has been in this ground since before the water. The story behind a dirt-law practice at Lake of the Ozarks."
+>
+  <section>
+    <div class="wrap">
+      <span class="eyebrow">The Story</span>
+      <h1>Four generations<br />in the ground.</h1>
+
+      <div class="story-grid">
+        <div class="col1 prose">
+          <p>
+            The original Linn Creek is under the Lake. They drowned the town in 1931 so all of this
+            could exist, and my family has been in this ground ever since. My grandparents founded
+            the water and sewer company that laid the lines this shore still runs on. My father
+            builds custom homes on it. My sister sells the lots. I live in Linn Creek — the second
+            one — a few minutes from the courthouse in Camdenton.
+          </p>
+          <p>
+            Before law, I was a newspaper editor in Montana and then a legal writer — the person
+            behind thousands of the plain-English legal articles you've probably already read
+            without knowing it. That's why this site has tools and answers on it instead of
+            adjectives, and why the prices will be printed in full the day the practice opens.
+          </p>
+        </div>
+        <div class="prose">
+          <p>
+            So when I say dirt law, I mean it literally: the deeds, docks, liens, contracts, and
+            closings that hold the Lake economy together. I've watched these deals from the
+            excavator side, the builder side, and the closing-table side. In 2027, I start papering
+            them.
+          </p>
+          <p>
+            No waiting room. No hourly meter. No associate you've never met. One lawyer, in boots,
+            with the deadline already calculated before you called.
+          </p>
+          <p>
+            Until then: the <a href="/guides/">guides</a> are free, the
+            <a href="/tools/lien-deadline-calculator/">Lien Clock</a> runs for anybody, and the
+            <a href="/#letter">Launch Letter</a> is one email, once, when the doors open.
+          </p>
+          <p class="sig">— TY McDUFFEY · LINN CREEK, MISSOURI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contour" role="presentation"><span>WATERLINE</span></div>
+
+  <section class="band-wash">
+    <div class="wrap prose">
+      <span class="eyebrow">Why "Elephant Rock"</span>
+      <h2>Named for the oldest thing in the Ozarks.</h2>
+      <p>
+        Elephant Rocks are billion-year-old granite — the most permanent thing in this part of the
+        world. Property law is the paperwork we put on top of ground like that: who owns it, who can
+        build on it, who gets paid for the work, and what happens at the waterline. A practice named
+        for the rock is a promise about how the work gets done. Set it right, and it holds.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .story-grid{display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,3.5rem); margin-top:2rem;}
+  .col1 p:first-of-type::first-letter{
+    font-family:var(--display); font-weight:900; font-size:3.6rem; float:left;
+    line-height:.82; padding-right:.55rem; padding-top:.28rem; color:var(--water-deep);
+  }
+  .sig{font-family:var(--mono); font-size:.78rem; letter-spacing:.1em; color:var(--granite); margin-top:1.2rem;}
+  @media (max-width:820px){
+    .story-grid{grid-template-columns:1fr;}
+  }
+</style>

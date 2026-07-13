@@ -1,0 +1,125 @@
+---
+import Base from '../../layouts/Base.astro';
+import LienClock from '../../components/LienClock.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: "Missouri Mechanic's Lien Deadlines, Explained — Plus a Free Deadline Calculator",
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  about: "Missouri mechanic's lien deadlines under RSMo Chapter 429",
+});
+---
+
+<Base
+  title="Missouri Mechanic's Lien Deadline Calculator — The Lien Clock · Elephant Rock Law"
+  description="Free Missouri mechanic's lien deadline calculator. Enter your last day of labor or materials and see the Chapter 429 filing and enforcement deadlines — plus a plain-English guide to how liens actually work."
+  schema={schema}
+>
+  <section>
+    <div class="wrap tool-grid">
+      <div class="prose">
+        <span class="eyebrow">Free Tool + Guide · Construction</span>
+        <h1>The Lien Clock.</h1>
+        <p class="lede">
+          You did the work. You didn't get paid. Missouri gives you a lien on the property itself —
+          but only if you move inside the deadlines. Run the clock on the right, then read how the
+          system actually works below.
+        </p>
+        <p class="kicker">By Ty McDuffey, J.D. · Built at Lake of the Ozarks</p>
+      </div>
+      <LienClock />
+    </div>
+  </section>
+
+  <div class="contour" role="presentation"><span>WATERLINE</span></div>
+
+  <section>
+    <div class="wrap prose">
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri law, not advice about your job. Lien law is
+        deadline-driven and role-specific — the safest move is always to act early and confirm your
+        exact dates with a Missouri-licensed attorney.
+      </div>
+
+      <h2>What a mechanic's lien actually is</h2>
+      <p>
+        A mechanic's lien under Missouri Revised Statutes Chapter 429 is a claim recorded against
+        the real estate you improved. It turns "they owe me" into "the property owes me" — which
+        matters enormously, because owners who ignore invoices tend to stop ignoring anything that
+        clouds their title, blocks a refinance, or complicates a sale. For contractors, subs,
+        suppliers, and equipment lessors, it's the single most powerful collection tool Missouri
+        law provides, and it costs a filing, not a lawsuit, to create.
+      </p>
+
+      <h2>The clock that matters most</h2>
+      <p>
+        The headline deadline: a lien statement generally must be filed within <strong>six months
+        after the indebtedness accrues</strong> — for most trades, six months from the last day you
+        furnished labor or materials on the job (RSMo 429.080). That's what the calculator above
+        estimates. Miss it and the lien right is gone; no amount of being right about the money
+        brings it back. Then a second clock starts: once the lien is filed, an enforcement suit
+        generally must be brought within <strong>six months of the filing</strong> (RSMo 429.170),
+        or the lien lapses.
+      </p>
+
+      <h2>The traps between you and a valid lien</h2>
+      <ul>
+        <li>
+          <strong>Notice requirements.</strong> Missouri layers notice duties on top of the
+          deadlines — including a ten-day pre-filing notice to the owner for original contractors,
+          and specific disclosure and notice rules on residential work that can make or break a
+          claim. Which notices apply depends on your role and the property type.
+        </li>
+        <li>
+          <strong>Punch-list math.</strong> Trivial warranty or touch-up work usually does not
+          restart the six months. Counting from the wrong "last day" is the classic way to blow the
+          deadline while believing you're safe.
+        </li>
+        <li>
+          <strong>The "just and true account."</strong> The lien statement must accurately itemize
+          the claim. Sloppy, padded, or vague statements get liens thrown out on paperwork alone.
+        </li>
+        <li>
+          <strong>Your role changes your rules.</strong> Original contractor, subcontractor, and
+          supplier each carry different notice duties. Assume nothing from what the GC did or
+          didn't do.
+        </li>
+      </ul>
+
+      <h2>What smart contractors do before there's a problem</h2>
+      <p>
+        The strongest lien position is built at contract time, not collection time: contracts that
+        pin down scope, draw schedules, and change orders in writing; job files that record first
+        and last days on site; and a habit of calendaring the six-month date the day a job goes
+        sideways, not the month the check is officially late. If a payment fight is already on, the
+        order of operations is simple — confirm your last-furnished date, get the required notices
+        out, and file a clean statement well inside the window. The lien creates the leverage;
+        most matters settle in its shadow without a suit ever being filed.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If your clock reads under 60 days</span>
+        Don't wait for 2027 — hire a Missouri construction attorney this week. Bring your contract,
+        invoices, and last-day-on-site records, and this page will have already done your briefing
+        for you.
+      </div>
+
+      <p class="fine">
+        The calculator estimates the general six-month periods and does not account for
+        role-specific notice rules, disputed accrual dates, or anything else about your job.
+        Educational content only; not legal advice; no attorney-client relationship. The choice of a
+        lawyer is an important decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .tool-grid{display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(2rem,5vw,4rem); align-items:start;}
+  @media (max-width:820px){
+    .tool-grid{grid-template-columns:1fr;}
+  }
+</style>

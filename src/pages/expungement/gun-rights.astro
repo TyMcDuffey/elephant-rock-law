@@ -1,0 +1,139 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// EDITOR NOTE (Ty): This page walks the state-vs-federal line deliberately —
+// the honest answer is that Missouri expungement restores state-law standing
+// while the federal question (18 U.S.C. §922(g) + §921(a)(20)'s expungement
+// carve-out as applied to Missouri's statute) remains unsettled territory that
+// competent counsel must evaluate case by case. Do NOT let any edit harden the
+// federal answer into a yes or no. You know this area from the Hemani work —
+// give it your read before publish.
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Does Missouri Expungement Restore Gun Rights? The Honest Answer',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Firearm rights restoration and Missouri expungement under RSMo 610.140',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Does expungement restore gun rights in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Under Missouri law, an expunged offense is generally treated as if it never occurred, which restores state-law standing for most nonviolent records. The federal question is more complicated: federal law contains an expungement carve-out, but how it applies turns on the offense, the order, and evolving federal case law — a question for counsel, not a website.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can a felon get gun rights back in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Sometimes — the realistic path for an eligible nonviolent felony is expungement under RSMo 610.140 after the three-year waiting period. Offenses on the exclusion list, including dangerous felonies and violent offenses, cannot be expunged and the disability remains.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Does Missouri Expungement Restore Gun Rights? The Honest Answer (2026)"
+  description="The straight answer on expungement and firearm rights in Missouri: what RSMo 610.140 restores under state law, why the federal question under 18 U.S.C. 922(g) is genuinely harder, and the realistic path for eligible nonviolent records."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · Gun Rights · Updated July 13, 2026</span>
+      <h1>Does expungement restore gun rights in Missouri?</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        The honest answer has two halves. Under <strong>Missouri law</strong>, an expunged offense
+        is generally treated as if it never occurred — which restores state-law standing for most
+        eligible nonviolent records. Under <strong>federal law</strong>, the answer depends on the
+        offense, the order, and case law that is still moving — and anyone who gives you a clean
+        one-word answer to the federal half is selling something.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first — this one matters more than most</span>
+        General information, not advice — and in this specific area, acting on the wrong answer is
+        itself a federal crime. Before possessing a firearm after any conviction, get a
+        Missouri-licensed attorney's written analysis of <em>your</em> record. No exceptions.
+      </div>
+
+      <h2>The state half: what Missouri expungement actually restores</h2>
+      <p>
+        Missouri's expungement statute is unusually strong on effect: once an order is granted
+        under §610.140, the offense is generally treated for most purposes as if it never
+        happened, and the person is restored to the status they held before the case. For firearm
+        purposes under <em>state</em> law, that's the mechanism — Missouri's felon-in-possession
+        statute keys off the conviction, and an expunged conviction is no longer there to key off.
+        The path, then, runs through ordinary eligibility:
+        <a href="/expungement/eligibility/">the waiting periods, lifetime caps, and — critically —
+        the exclusion list</a>. Dangerous felonies, violent offenses, and most weapons offenses
+        can't be expunged at all, and for those records the disability simply remains. No separate
+        "gun rights restoration petition" fixes what the exclusion list forecloses.
+      </p>
+
+      <h2>The federal half: where the honest answer gets careful</h2>
+      <p>
+        Federal law bars firearm possession after a felony conviction (18 U.S.C. §922(g)), but
+        also contains a carve-out: a conviction that has been expunged or set aside, or for which
+        civil rights have been restored, generally doesn't count — <em>unless</em> the expungement
+        itself restricts firearm rights (§921(a)(20)). Whether a given Missouri expungement order
+        threads that needle involves how the federal courts read Missouri's statute, what the
+        specific order says, whether the underlying offense triggers a different federal
+        disqualifier entirely (domestic-violence misdemeanors live under their own federal rule),
+        and Second Amendment case law that has been actively evolving in the federal circuits.
+        This is the part where a website's job is to tell you the truth: <strong>the federal
+        question is real, it is record-specific, and it deserves a lawyer's written answer before
+        you touch a firearm</strong> — because the penalty for guessing wrong is a federal
+        prosecution, not a paperwork problem.
+      </p>
+
+      <h2>The realistic sequence for most people</h2>
+      <ol>
+        <li><strong>Map the record.</strong> Every case, every county, exact charges and dispositions — the analysis is only as good as the record it's built on.</li>
+        <li><strong>Run eligibility.</strong> <a href="/expungement/eligibility/">The §610.140 rules</a>: waiting periods, the three-misdemeanor/two-felony caps, and whether anything sits on the exclusion list.</li>
+        <li><strong>Petition and win the expungement.</strong> <a href="/expungement/process/">The process</a> runs county by county; <a href="/expungement/costs/">the costs are here</a>. Note the automatic Clean Slate track clears eligible drug records on its own timeline — <a href="/expungement/clean-slate/">but confirm the clearing actually happened</a> before relying on it for anything, least of all this.</li>
+        <li><strong>Get the federal analysis in writing.</strong> With the order in hand, have counsel evaluate the federal carve-out as applied to your specific offense and order — and keep that opinion with the certified copy of the order, forever.</li>
+      </ol>
+
+      <h2>Why this question fills the search box</h2>
+      <p>
+        Because the internet answers it badly in both directions — forums promising that any
+        expungement is a full restoration, and scare content insisting nothing ever restores
+        anything. The truth is narrower and more useful: for an eligible nonviolent Missouri
+        record, expungement is the realistic path, the state half is strong, and the federal half
+        is a genuine legal question with a knowable answer for <em>your</em> record — just not a
+        universal one. That's not hedging; that's the actual shape of the law.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If this question is why you're here</span>
+        A Missouri-licensed attorney can run the eligibility analysis and the federal question
+        today. When this practice opens in 2027, expungement petitions will carry a
+        <a href="/#rates">published flat fee</a> — and this analysis will be part of the
+        conversation, not an upsell. The <a href="/#letter">Launch Letter</a> is one email when
+        the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026 — federal firearm law and its
+        application to state expungements is actively litigated territory; nothing here is a
+        clearance to possess a firearm. Not legal advice; no attorney-client relationship. The
+        choice of a lawyer is an important decision and should not be based solely upon
+        advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

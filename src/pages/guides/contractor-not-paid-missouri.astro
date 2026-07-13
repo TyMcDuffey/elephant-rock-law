@@ -1,0 +1,140 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: "Contractor Not Paid in Missouri? Every Remedy You Have, In Order",
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: "Remedies for unpaid contractors and subcontractors in Missouri: mechanic's liens, prompt-payment statutes, and contract claims",
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: "What can a subcontractor do if a contractor doesn't pay in Missouri?",
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: "Three main remedies: file a mechanic's lien against the property under RSMo Chapter 429 (within six months of last work, after the required notice), sue on the contract, and — on qualifying projects — invoke Missouri's prompt-payment statutes, which add interest on late payments.",
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How long does a contractor have to file a lien in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Six months from the last day of furnishing labor or materials (RSMo 429.080), with an enforcement suit due within six months after the lien is filed (RSMo 429.170). Subcontractors and suppliers must first serve a ten-day notice of intent.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Contractor Not Paid in Missouri? Every Remedy You Have, In Order (2026)"
+  description="Unpaid on a Missouri job? Your remedies in order: the Chapter 429 mechanic's lien (six-month deadline — calculator included), the prompt-payment statutes with 1.5%/month interest, and the contract claim. Contractor-side, plain English."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Construction · Updated July 13, 2026</span>
+      <h1>Contractor not paid in Missouri? Here's every lever, in order.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Built at Lake of the Ozarks job sites</p>
+
+      <p class="lede">
+        You have three levers, and the strongest one expires: a mechanic's lien against the
+        property itself (six months from your last day of work — no grace period), Missouri's
+        prompt-payment statutes that add interest to late checks, and the plain contract claim.
+        The order you pull them in decides whether you're negotiating or begging.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information for Missouri contractors, subs, and suppliers — not advice about your
+        job. Lien law is deadline-driven and role-specific; when the money is real, get your dates
+        in front of a Missouri-licensed construction attorney early.
+      </div>
+
+      <h2>Lever one: the mechanic's lien — the deadline that decides everything</h2>
+      <p>
+        Missouri lets the people who improved a property claim against the property itself under
+        RSMo Chapter 429. The mechanics: your lien statement must be filed within
+        <strong>six months of your last day furnishing labor or materials</strong> (§429.080);
+        subcontractors and suppliers must first serve a <strong>ten-day notice of intent</strong>
+        (§429.100); and once filed, the enforcement suit is due within
+        <strong>six months of the filing</strong> (§429.170). Owner-occupied residential work
+        carries extra consent-and-notice rules for subs. Run your exact dates on the
+        <a href="/tools/lien-deadline-calculator/">Lien Clock</a> right now — the six months is
+        jurisdictional, and trivial warranty touch-ups do not restart it.
+      </p>
+      <p>
+        Why it works: owners and GCs who comfortably ignore invoices cannot ignore a cloud on
+        title. A lien blocks refinances, complicates sales, and — on a project with a construction
+        lender — makes you everyone's problem. Most lien matters settle in the lien's shadow
+        without a suit ever being filed. And in a successful enforcement action, attorney fees can
+        be recoverable — the leverage compounds.
+      </p>
+
+      <h2>Lever two: the prompt-payment statutes — interest on every late dollar</h2>
+      <p>
+        Missouri backstops construction payment timing by statute. On <strong>public projects</strong>,
+        §34.057 requires owners to pay primes within thirty days of a proper invoice and primes to
+        pay subs within fifteen days of receiving payment — with <strong>1.5% per month
+        interest</strong> on late amounts. On <strong>private projects</strong>, §431.180 requires
+        payment according to the contract's terms and gives courts the power to award interest and
+        attorney fees against a party that fails to pay per the contract. These claims stack with
+        the lien — the lien secures the debt; prompt-pay makes delay itself expensive.
+      </p>
+
+      <h2>Lever three: the contract claim — and the paper that wins it</h2>
+      <p>
+        Underneath everything is the breach-of-contract suit: you performed, they didn't pay. What
+        decides these cases is almost never the law — it's the file. Signed contract or the chain
+        of emails that formed one, change orders in writing, delivery tickets, daily logs, photos,
+        and the invoice trail. The demand letter that precedes the suit hits hardest when it
+        arrives with the lien already filed and the interest already accruing: at that point
+        you're not asking to be paid, you're offering a discount on the alternative.
+      </p>
+
+      <h2>The order of operations when a check goes missing</h2>
+      <ol>
+        <li><strong>Lock your last-day date</strong> and run it through the <a href="/tools/lien-deadline-calculator/">calculator</a> — everything else is scheduled backward from that deadline.</li>
+        <li><strong>Send the required notice</strong> (the ten-day notice of intent for subs and suppliers) — early, not at the wire.</li>
+        <li><strong>Assemble the file</strong> — contract, change orders, tickets, photos, invoices — while memories are fresh.</li>
+        <li><strong>Demand in writing</strong> with a date certain, citing the lien deadline and the prompt-pay interest.</li>
+        <li><strong>File the lien statement</strong> well inside the window if the check doesn't land — a "just and true account," accurately itemized, because sloppy statements get liens thrown out on paperwork alone.</li>
+        <li><strong>Calendar the enforcement deadline</strong> the day you file — six months, and the lien lapses.</li>
+      </ol>
+
+      <h2>What smart operators fix before the next job</h2>
+      <p>
+        Every payment fight is cheaper to prevent at contract time: draw schedules with dates
+        instead of vibes, change orders that don't start work until signed, a file habit that
+        records first and last days on site, and a standing rule that the six-month date gets
+        calendared the day a job goes sideways — not the month the check is officially late.
+        Contract drafting built for how Lake jobs actually run is exactly the kind of flat-fee
+        work this practice is being built around.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If your clock reads under 60 days</span>
+        Don't wait for 2027 — get a Missouri construction attorney on it this week, and bring the
+        file from step three. This page has already done your briefing. If the timeline is longer,
+        the <a href="/#letter">Launch Letter</a> is one email when flat-fee lien work opens here.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Deadlines and notice duties vary by
+        role and project type; verify against the current text of RSMo Chapter 429, §431.180, and
+        §34.057. Not legal advice; no attorney-client relationship. The choice of a lawyer is an
+        important decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

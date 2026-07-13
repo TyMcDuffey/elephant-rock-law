@@ -1,0 +1,109 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Missouri Expungement Hub: Eligibility, Process, Costs, and the Clean Slate Law',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Missouri criminal record expungement — RSMo 610.140 petitions and the 2026 Clean Slate automatic expungement law',
+});
+---
+
+<Base
+  title="Missouri Expungement Hub — Eligibility, Process, Costs & the Clean Slate Law"
+  description="Everything about clearing a Missouri criminal record in one place: who qualifies under RSMo 610.140, how the petition process works, what it costs, and what the 2026 Clean Slate law automates. Statewide, plain English."
+  schema={schema}
+>
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Statewide Hub · Records · Updated July 13, 2026</span>
+      <h1>Missouri expungement, all in one place.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Author of state expungement guides</p>
+
+      <p class="lede">
+        Missouri now has two ways to clear a criminal record: a petition you file under RSMo
+        §610.140, and — starting no later than January 1, 2027 — an automatic system created by the
+        Clean Slate law signed July 9, 2026. This hub covers both, statewide, in plain English.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri law, not advice about your record. Eligibility turns on
+        the exact charge, disposition, and dates — details a website cannot know.
+      </div>
+
+      <h2>Start with your question</h2>
+      <div class="card-grid">
+        <a class="card" href="/expungement/eligibility/">
+          <span class="tract">Hub · Eligibility</span>
+          <h3>Do I qualify?</h3>
+          <p>Waiting periods, lifetime limits, the exclusion list, and the ten-year DWI rule — who can clear a Missouri record and who can't.</p>
+          <span class="go">Check the rules →</span>
+        </a>
+        <a class="card" href="/expungement/clean-slate/">
+          <span class="tract">Hub · Automatic</span>
+          <h3>The Clean Slate law</h3>
+          <p>What Missouri's new automatic expungement actually covers, when it starts, and why most records still need a petition.</p>
+          <span class="go">Read the breakdown →</span>
+        </a>
+        <a class="card" href="/expungement/process/">
+          <span class="tract">Hub · Process</span>
+          <h3>How the petition works</h3>
+          <p>Where to file, who gets notified, what the judge decides, and how long it takes from petition to sealed record.</p>
+          <span class="go">See the steps →</span>
+        </a>
+        <a class="card" href="/expungement/costs/">
+          <span class="tract">Hub · Costs</span>
+          <h3>What it costs</h3>
+          <p>The $250 statutory surcharge, the additional filing fees, the indigency waiver, and what attorneys typically charge.</p>
+          <span class="go">See the numbers →</span>
+        </a>
+        <a class="card" href="/expungement/gun-rights/">
+          <span class="tract">Hub · Gun Rights</span>
+          <h3>Does expungement restore gun rights?</h3>
+          <p>The honest two-part answer: what Missouri law restores, and why the federal question deserves a lawyer's written analysis.</p>
+          <span class="go">Get the straight answer →</span>
+        </a>
+      </div>
+
+      <h2>The short version</h2>
+      <p>
+        <strong>Petition track (§610.140):</strong> file in the court where the case happened, wait
+        out the statutory period (generally one year for eligible misdemeanors, three for eligible
+        felonies, eighteen months for arrests without conviction), stay clean, and a judge decides.
+        Lifetime limits: three misdemeanors and two felonies. <strong>Automatic track (Clean
+        Slate):</strong> the Highway Patrol clears certain eligible nonviolent records — the
+        enacting push centered on drug possession and paraphernalia convictions — on a rolling
+        basis, no petition and no fee, with the system required no later than January 1, 2027.
+        <strong>Neither track</strong> touches the long statutory exclusion list, and the one-time
+        ten-year expungement of a first alcohol-related driving offense under §610.130 remains
+        petition-only.
+      </p>
+
+      <h2>Why this hub exists</h2>
+      <p>
+        Fewer than one percent of Missourians eligible for record relief ever receive it — not
+        because the law is stingy, but because the process has been invisible, confusing, and
+        intimidating. The Clean Slate law fixes that for the simplest records and leaves everyone
+        else exactly where they were: needing a straight answer about which kind of record they
+        have. That's what these pages are for.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If your record is costing you opportunities now</span>
+        A Missouri-licensed attorney can file a petition today — the process doesn't wait for this
+        practice to open in 2027. If you can wait, the <a href="/#letter">Launch Letter</a> is one
+        email the day flat-fee expungement work begins here.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Not legal advice; no
+        attorney-client relationship. The choice of a lawyer is an important decision and should
+        not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

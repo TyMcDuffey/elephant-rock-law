@@ -1,0 +1,132 @@
+/* ELEPHANT ROCK LAW — design tokens (see brand-book.md, Direction A) */
+:root{
+  --paper:#EAE8E0;
+  --ink:#1E1B16;
+  --granite:#57514A;
+  --water:#3E6F73;
+  --water-deep:#2E565A;
+  --oxide:#8C3B2E;
+  --wash:#DFDBD0;
+  --line:#C9C4B6;
+  --gold:#E8B24A;
+  --display:'Rokkitt', Georgia, serif;
+  --body:'Source Serif 4', Georgia, serif;
+  --mono:'IBM Plex Mono', 'Courier New', monospace;
+  --max:1100px;
+  --max-prose:72ch;
+  --pad:clamp(1.1rem, 4vw, 2.5rem);
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--body);
+  font-size:1.06rem;
+  line-height:1.65;
+}
+a{color:var(--water-deep); text-decoration-thickness:1px; text-underline-offset:3px;}
+a:hover{color:var(--oxide);}
+:focus-visible{outline:3px solid var(--water); outline-offset:2px;}
+img{max-width:100%; height:auto;}
+
+.wrap{max-width:var(--max); margin:0 auto; padding-left:var(--pad); padding-right:var(--pad);}
+section{padding-top:clamp(3rem,7vw,4.5rem); padding-bottom:clamp(3rem,7vw,4.5rem);}
+
+.eyebrow{
+  font-family:var(--mono); font-size:.72rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--water-deep); display:block; margin-bottom:.85rem;
+}
+h1{font-family:var(--display); font-weight:900; font-size:clamp(2.4rem,6.5vw,4.2rem); line-height:1.03; letter-spacing:-.01em;}
+h2{font-family:var(--display); font-weight:800; font-size:clamp(1.7rem,3.6vw,2.4rem); line-height:1.12; margin-bottom:1.1rem;}
+h3{font-family:var(--display); font-weight:800; font-size:1.3rem; line-height:1.2;}
+.water-word{color:var(--water-deep);}
+
+.btn{
+  display:inline-block; font-family:var(--mono); font-size:.86rem; letter-spacing:.04em;
+  padding:.85rem 1.4rem; border:2px solid var(--ink); background:var(--ink); color:var(--paper);
+  text-decoration:none; cursor:pointer; transition:background .15s, color .15s, border-color .15s;
+}
+.btn:hover{background:var(--water-deep); border-color:var(--water-deep); color:#fff;}
+.btn-ghost{background:transparent; color:var(--ink);}
+.btn-ghost:hover{background:var(--ink); color:var(--paper);}
+
+/* Bands */
+.band-wash{background:var(--wash); border-top:2px solid var(--line); border-bottom:2px solid var(--line);}
+.band-ink{background:var(--ink); color:var(--paper);}
+.band-ink .eyebrow{color:var(--gold);}
+.band-ink h2{color:var(--paper);}
+.band-ink p{color:#CFC9BD;}
+.band-ink strong{color:var(--paper);}
+.band-ink a{color:#9FC6C9;}
+
+/* Contour divider */
+.contour{position:relative; height:22px; margin:0;}
+.contour::before{content:""; position:absolute; left:0; right:0; top:10px; height:2px; background:var(--water); opacity:.55;}
+.contour::after{
+  content:""; position:absolute; left:0; right:0; top:2px; height:8px;
+  background:repeating-linear-gradient(90deg, transparent 0 78px, var(--water) 78px 80px);
+  opacity:.55;
+}
+.contour span{
+  position:absolute; left:50%; transform:translateX(-50%); top:0;
+  background:var(--paper); padding:0 .8rem;
+  font-family:var(--mono); font-size:.62rem; letter-spacing:.3em; color:var(--water-deep);
+}
+
+/* Prose (guides + articles) */
+.prose{max-width:var(--max-prose);}
+.prose h2{margin-top:2.4rem;}
+.prose h3{margin-top:1.8rem; margin-bottom:.6rem;}
+.prose p{margin-bottom:1.05rem;}
+.prose ul, .prose ol{margin:0 0 1.05rem 1.4rem;}
+.prose li{margin-bottom:.45rem;}
+.prose .lede{font-size:1.18rem; color:var(--granite); margin-bottom:1.5rem;}
+.kicker{
+  font-family:var(--mono); font-size:.72rem; letter-spacing:.14em; text-transform:uppercase;
+  color:var(--granite); margin-top:.9rem;
+}
+.callout{
+  border-left:5px solid var(--water); background:var(--wash);
+  padding:1.1rem 1.2rem; margin:1.4rem 0; font-size:.98rem;
+}
+.callout.oxide{border-left-color:var(--oxide);}
+.callout .k{font-family:var(--mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--water-deep); display:block; margin-bottom:.4rem;}
+.callout.oxide .k{color:var(--oxide);}
+
+/* Cards */
+.card-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1.1rem; margin-top:1.8rem;}
+.card{
+  background:var(--paper); border:1.5px solid var(--line); border-top:4px solid var(--water);
+  padding:1.2rem 1.15rem 1.05rem; display:flex; flex-direction:column; gap:.5rem;
+  text-decoration:none; color:var(--ink); transition:border-color .15s;
+}
+a.card:hover{border-top-color:var(--oxide); color:var(--ink);}
+.card .tract{font-family:var(--mono); font-size:.64rem; letter-spacing:.16em; color:var(--granite); text-transform:uppercase;}
+.card p{font-size:.9rem; color:var(--granite); line-height:1.5; flex:1;}
+.card .go{font-family:var(--mono); font-size:.76rem; font-weight:600; color:var(--water-deep); border-top:1px solid var(--line); padding-top:.6rem;}
+
+/* Stamp + fine print */
+.stamp{
+  display:inline-block; font-family:var(--mono); font-size:.66rem; letter-spacing:.14em;
+  color:var(--oxide); border:1.5px solid var(--oxide); padding:.28rem .6rem;
+  transform:rotate(-1.5deg); margin-bottom:1rem; text-transform:uppercase;
+}
+.fine{font-family:var(--mono); font-size:.72rem; color:var(--granite); line-height:1.7; margin-top:1.2rem; max-width:78ch;}
+
+/* FAQ */
+.faq details{border-top:1.5px solid var(--line); padding:1rem 0;}
+.faq details:last-of-type{border-bottom:1.5px solid var(--line);}
+.faq summary{
+  font-family:var(--display); font-weight:800; font-size:1.15rem; cursor:pointer;
+  list-style:none; display:flex; justify-content:space-between; align-items:center; gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+"; font-family:var(--mono); color:var(--water-deep); font-size:1.2rem;}
+.faq details[open] summary::after{content:"–";}
+.faq details p{margin-top:.7rem; color:var(--granite); max-width:70ch;}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{transition:none !important;}
+}

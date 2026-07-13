@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://elephantrocklaw.com/sitemap-index.xml

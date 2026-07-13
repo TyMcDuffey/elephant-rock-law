@@ -1,0 +1,143 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// EDITOR NOTE (Ty): Scope language below is tightened to drug possession /
+// paraphernalia per CCRC, the MO Clean Slate campaign, and the Senate bill
+// summary (new §§610.141–610.144). Verify against the enrolled bill text and
+// the codified sections on revisor.mo.gov before final publish, and cite the
+// live statute the day it appears.
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: "Missouri's Clean Slate Law: What SB 1421 Automatically Expunges (and What It Doesn't)",
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Missouri SB 1421 automatic expungement — Clean Slate law signed July 9, 2026',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Is expungement automatic in Missouri now?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Partially. The Clean Slate law signed July 9, 2026 creates automatic expungement for certain eligible nonviolent records — centered on drug possession and paraphernalia convictions — run by the Missouri State Highway Patrol, no later than January 1, 2027. Most other records still require a petition under RSMo 610.140.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'When does Missouri automatic expungement start?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The statute requires the system to operate when technically feasible and no later than January 1, 2027, with the Highway Patrol screening and clearing eligible records on a rolling basis.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Does the Clean Slate law cover DWI?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No. The one-time ten-year expungement of a first alcohol-related driving offense under RSMo 610.130 remains petition-only and is not part of the automatic system.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Missouri's Clean Slate Law: What SB 1421 Automatically Expunges (and What It Doesn't)"
+  description="Missouri's Clean Slate law, signed July 9, 2026, automatically expunges certain nonviolent drug records — misdemeanors after 1 year, felonies after 3 — no later than January 1, 2027. Who it clears, who it skips, and why most records still need a petition."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · Automatic · Updated July 13, 2026</span>
+      <h1>What Missouri's Clean Slate law actually automates.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        Missouri's Clean Slate law — part of Senate Bill 1421, signed July 9, 2026 — automatically
+        expunges certain eligible nonviolent records, centered on drug possession and paraphernalia
+        convictions: misdemeanors one year after the case fully resolves, felonies after three. The
+        Highway Patrol runs it, no petition and no fee, no later than January 1, 2027.
+      </p>
+
+      <h2>Is expungement automatic in Missouri now?</h2>
+      <p>
+        Partially — and the gap between "partially" and the headlines is where most people's
+        questions live. The automatic track covers a defined set of eligible nonviolent offenses;
+        the legislative push and the enacting language center on <strong>felony and misdemeanor
+        drug possession and unlawful use of drug paraphernalia</strong>. Violent offenses and
+        offenses against children are expressly excluded. Everything outside the covered set stays
+        exactly where it was: on the <a href="/expungement/process/">petition track</a> under RSMo
+        §610.140.
+      </p>
+
+      <h2>How the automatic system works</h2>
+      <p>
+        Instead of court-by-court paperwork, the Missouri State Highway Patrol's central records
+        repository screens records by offense code and clears eligible entries on a rolling basis —
+        as the Senate co-sponsor described it, people will "wake up, essentially the next morning,"
+        with the record cleared. Eligible misdemeanors clear one year after final disposition;
+        eligible felonies after three years, with clean conduct in between. Automatic clearings
+        count against the same lifetime caps as petitions — three misdemeanors, two felonies —
+        under new statutory sections created by the bill. The system must run "when technically
+        feasible" and <strong>no later than January 1, 2027</strong>.
+      </p>
+
+      <h2>What the automatic system will not do</h2>
+      <p>
+        <strong>It won't touch most record types.</strong> Non-drug offenses, arrests that never
+        became convictions, and anything on the exclusion list stay petition-track.
+        <strong>It won't do the ten-year DWI expungement.</strong> §610.130 remains petition-only.
+        <strong>It won't be instant for everyone.</strong> "No later than January 1, 2027" is when
+        the system must exist, not when every eligible record is clean — Missouri's marijuana
+        auto-expungement after 2022 cleared digital records fast and left paper records grinding
+        for years. And <strong>it can't exercise judgment</strong> — records the matching system
+        misses, miscodes, or can't read (older non-digital cases) will need a human to fix, which
+        means a petition.
+      </p>
+
+      <h2>So should you wait, or file?</h2>
+      <p>
+        If your record is a covered nonviolent drug conviction and nothing urgent rides on it:
+        waiting may cost you nothing but time — verify next year that the clearing happened and
+        keep proof of your sentence-completion date. If your record falls outside the automatic
+        lane, includes an arrest, involves the DWI rule, or a job, lease, license, or custody
+        matter can't wait for a state rollout — the petition track works today.
+        <a href="/expungement/eligibility/">Start with the eligibility rules</a> and
+        <a href="/expungement/costs/">the real costs</a>.
+      </p>
+
+      <h2>The bigger picture</h2>
+      <p>
+        Fewer than one percent of eligible Missourians were getting expungements under the
+        petition-only system — advocates put the economic cost in the billions in suppressed annual
+        wages statewide. Automating the simplest cases is the state admitting the process itself
+        was the barrier. The honest one-sentence summary of the Clean Slate law: the easiest
+        records will now clean themselves, and everyone else just got a very good reason to find
+        out which kind they have.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Check where you stand</span>
+        The <a href="/expungement/eligibility/">eligibility page</a> walks the rules; a
+        ninety-second interactive checker is in the works. The <a href="/#letter">Launch Letter</a>
+        will announce it — plus one email when flat-fee expungement work opens here in 2027.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026 — verify against the enrolled bill
+        text and codified statutes (new sections under RSMo Chapter 610) before relying on any date
+        or limit. Not legal advice; no attorney-client relationship. The choice of a lawyer is an
+        important decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

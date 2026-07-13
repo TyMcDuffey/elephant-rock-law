@@ -1,0 +1,163 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Contract for Deed in Missouri: The New Rules, the Old Risks, and What to Check Before You Sign',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Contracts for deed in Missouri under the Contract for Deed Act, RSMo 442.700 et seq.',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Is a contract for deed legal in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes — but it is now regulated. The Missouri Contract for Deed Act (RSMo 442.700 and following) imposes disclosure and recording requirements on sellers, and much of the older advice online predates it.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Is a contract for deed risky for the buyer?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Historically, very — the buyer pays like an owner but the seller keeps the deed, so a default late in the term or a problem on the seller side could cost the buyer everything paid. The Contract for Deed Act adds protections, but the structural risk remains and the contract terms decide most outcomes.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Does a contract for deed have to be recorded in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Under the Contract for Deed Act, recording is now a required protection — an unrecorded contract leaves the buyer exposed to the seller\u2019s creditors, liens, and even a competing sale. Recording happens at the Recorder of Deeds in the county where the land sits.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Contract for Deed in Missouri: New Rules, Old Risks, and What to Check Before Signing"
+  description="Missouri now regulates contracts for deed under RSMo 442.700 et seq. — disclosure and recording rules most online advice predates. How these deals work, why buyers historically got burned, and the checklist for either side."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Real Estate · Updated July 13, 2026</span>
+      <h1>Contract for deed in Missouri: the new rules and the old risks.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        A contract for deed is seller financing where the buyer pays like an owner but the seller
+        keeps the deed until the last payment clears. Missouri now regulates these deals under the
+        Contract for Deed Act (RSMo §442.700 and following) — and most of the advice you'll find
+        online was written before it existed.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri law, not advice about your deal. Contracts for deed are
+        the single most lawyer-worthy transaction in residential real estate — the terms decide
+        everything, and they vary wildly.
+      </div>
+
+      <h2>Is a contract for deed legal in Missouri?</h2>
+      <p>
+        Yes — legal, common in rural Missouri and around the Lake, and now <strong>regulated</strong>.
+        The Contract for Deed Act layered consumer protections onto a structure that had operated
+        for generations on handshakes and boilerplate: sellers face disclosure obligations, the
+        contract belongs on record, and the buyer's position looks less like a tenant's and more
+        like a borrower's than it used to. If the article, form, or advice you're reading doesn't
+        mention the Act, it's describing the old world.
+      </p>
+
+      <h2>Why buyers historically got burned</h2>
+      <p>
+        The structure front-loads the risk onto the buyer. You pay the down payment, the monthly
+        installments, the taxes, the insurance, and the repairs — everything an owner pays — while
+        the deed stays in the seller's name. Miss payments in year nine of a ten-year term and, under
+        the old harsh defaults, you could be treated like a tenant being evicted: everything paid,
+        forfeited. And the risk runs both directions in time — a seller who dies, divorces,
+        gets sued, or takes a loan against the property mid-term can cloud the title you've been
+        paying toward for years. An unrecorded contract makes every one of those problems worse,
+        because the world has no notice you exist.
+      </p>
+
+      <h2>What the Contract for Deed Act changes</h2>
+      <p>
+        The Act's core moves: <strong>disclosure</strong> — sellers must put the essential terms and
+        the property's condition on paper before signing; <strong>recording</strong> — the contract
+        goes on record at the county Recorder of Deeds, putting creditors and later buyers on notice
+        of your interest; and <strong>a fairer default framework</strong> — pushing these
+        arrangements toward being treated like the financing they actually are rather than a
+        landlord-tenant relationship with extra steps. The protections are real, but they're floors,
+        not ceilings — the contract's own terms still decide the interest rate, the balloon, the
+        cure period, and who eats the roof repair.
+      </p>
+
+      <h2>The checklist before anyone signs</h2>
+      <ul>
+        <li>
+          <strong>Title, first and always.</strong> A title search before signing — does the seller
+          actually own it free of the mortgage, liens, and heirs' claims that will outrank you?
+        </li>
+        <li>
+          <strong>Record the contract.</strong> At the Recorder of Deeds in the county where the
+          land sits, immediately. Unrecorded is unprotected.
+        </li>
+        <li>
+          <strong>Read the default clause like it will happen.</strong> Cure periods, notice, and
+          what happens to everything you've paid — this paragraph is the whole deal.
+        </li>
+        <li>
+          <strong>Pin down taxes, insurance, and escrow.</strong> Who pays, who verifies payment,
+          and what happens when the seller's mortgage lender notices the arrangement.
+        </li>
+        <li>
+          <strong>Plan the endgame.</strong> How and when the deed actually transfers, who pays
+          closing costs then, and what proof of payoff you'll hold.
+        </li>
+      </ul>
+      <p>
+        Sellers have a mirror-image list: the Act's disclosure duties, remedies drafting that will
+        survive the new framework, and the tax treatment of installment sales. Around the Lake,
+        add the local layer — <a href="/guides/lake-of-the-ozarks-dock-permits/">a dock permit that
+        needs transferring</a> and shoreline compliance that shouldn't wait a decade for the deed.
+      </p>
+
+      <h2>When this deal makes sense — and when it doesn't</h2>
+      <p>
+        A contract for deed solves a real problem: buyers who can't get bank financing and sellers
+        who want a sale now with income over time. Done right — clean title, recorded contract,
+        fair default terms, an amortization schedule both sides can read — it works. Done on a
+        two-page form from the internet, it's a lawsuit with a payment plan. The honest rule: this
+        is the one residential transaction where "we didn't use a lawyer" is the beginning of most
+        of the bad stories.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Holding or considering one of these right now</span>
+        A Missouri-licensed real estate attorney can review the contract and the title today — and
+        if the deal predates the Contract for Deed Act, it's worth asking how the new framework
+        touches it. When this practice opens in 2027, contract-for-deed review will be a
+        <a href="/#rates">published flat fee</a>. The <a href="/#letter">Launch Letter</a> is one
+        email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026 — verify the current text of RSMo
+        §§442.700–442.746 before relying on any requirement. Not legal advice; no attorney-client
+        relationship. The choice of a lawyer is an important decision and should not be based
+        solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

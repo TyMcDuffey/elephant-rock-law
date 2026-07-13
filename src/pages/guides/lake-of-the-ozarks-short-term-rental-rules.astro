@@ -1,0 +1,161 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// EDITOR NOTE (Ty): The Hamner R-1 ruling reference and the county lodging-tax
+// rates (Camden 3% / Miller 5%, remitted via the Tri-County Lodging
+// Association) come from the R3 research run. Verify the case name/holding and
+// current tax rates against primary sources before final publish — town
+// ordinances in this space move fast, and Lake Ozark was reportedly
+// considering a registration requirement as of the research date.
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Short-Term Rental Rules at Lake of the Ozarks: The Owner-Side Guide, Town by Town',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Short-term rental regulation at Lake of the Ozarks: county zoning, city ordinances, lodging taxes, and HOA restrictions',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Are short-term rentals allowed at Lake of the Ozarks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Broadly yes — the Lake is one of the most STR-dense markets in Missouri — but the rules are layered: county zoning, city ordinances (Osage Beach restricts rentals under 30 days in R-3 zoning), lodging taxes (roughly 3% in Camden County, 5% in Miller County), and private HOA or subdivision covenants that can ban rentals regardless of what the government allows.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can an HOA ban short-term rentals in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Generally yes — recorded covenants are private contracts that run with the land, and Missouri courts enforce valid rental restrictions even where city and county rules would allow the rental. The covenants, and any amendments, are the first documents to read before buying an STR property.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Do I owe lodging tax on my Lake of the Ozarks Airbnb?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Almost certainly — Lake-area counties impose lodging taxes on short stays (roughly 3% in Camden County and 5% in Miller County, administered through the Tri-County Lodging Association), on top of state and local sales taxes. Platform collection does not always cover every layer, so verify what your listing platform actually remits.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Short-Term Rental Rules at Lake of the Ozarks: The Owner-Side Guide (2026)"
+  description="STR rules at Lake of the Ozarks, owner-side and town by town: county zoning and the R-1 ruling, the Osage Beach 30-day R-3 restriction, Camden's ~3% and Miller's ~5% lodging taxes, HOA covenant traps, and the pre-purchase checklist."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Real Estate / STR · Updated July 13, 2026</span>
+      <h1>Short-term rental rules at the Lake, owner-side.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        Yes, short-term rentals are broadly legal at Lake of the Ozarks — this is one of the
+        densest STR markets in Missouri — but "legal" is four separate questions stacked on top of
+        each other: county zoning, city ordinance, lodging tax, and the private covenants on your
+        own subdivision. Owners get burned when they check one layer and assume the other three.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information for Lake-area owners and buyers, not advice about your property. STR
+        rules here change town by town and year by year — verify the current ordinance and your
+        recorded covenants before listing or buying.
+      </div>
+
+      <h2>Layer one: county zoning — and the ruling that shaped it</h2>
+      <p>
+        In the unincorporated Lake area, the county land-use code is the baseline, and the live
+        question for years has been whether renting a house by the night is a "residential" use of
+        residentially-zoned land. That fight came to a head in Camden County's R-1 litigation —
+        the Hamner ruling — over whether nightly rentals belong in single-family zoning under the
+        county's Unified Land Use Code. The practical takeaway for owners: <strong>your parcel's
+        zoning designation matters</strong>, the county's code is the document that controls, and
+        an enforcement letter citing it is not a bluff to ignore. If you're buying specifically to
+        rent, confirm the zoning classification and the county's current enforcement posture
+        <em>before</em> closing, not after the first complaint.
+      </p>
+
+      <h2>Layer two: city ordinances — the map inside the map</h2>
+      <p>
+        Incorporated towns write their own rules on top of the county's. The clearest example:
+        <strong>Osage Beach permits short-term rentals generally but restricts them in R-3
+        zoning, where a thirty-day minimum stay applies</strong> — meaning two houses a block
+        apart can have opposite legal answers. Other Lake towns run the spectrum from permissive
+        to actively tightening; Lake Ozark has been weighing a registration requirement. The rule
+        of thumb: the town's zoning map plus its rental ordinance together answer the question,
+        and both change — a property that was compliant when listed can become nonconforming after
+        a council vote.
+      </p>
+
+      <h2>Layer three: the taxes — what the platforms don't always cover</h2>
+      <p>
+        Short stays at the Lake carry lodging taxes on top of ordinary sales taxes:
+        <strong>roughly 3% in Camden County and 5% in Miller County</strong>, administered through
+        the Tri-County Lodging Association, which funds the Lake's tourism marketing. The trap:
+        owners assume Airbnb or Vrbo "handles the taxes," but platform collection agreements don't
+        always cover every local layer, and the owner — not the platform — holds the liability for
+        the gap. Fifteen minutes verifying exactly which taxes your platform remits, in writing,
+        is the cheapest audit defense available.
+      </p>
+
+      <h2>Layer four: the covenants — the layer that outranks city hall</h2>
+      <p>
+        The government can say yes and your subdivision can still say no. Recorded covenants are
+        private contracts that run with the land, and Missouri courts enforce valid rental
+        restrictions — minimum-stay rules, outright STR bans, amendment provisions that let a
+        supermajority of neighbors change the rules after you've bought. Around the Lake, where
+        condo regimes and platted subdivisions dominate the shoreline, <strong>the covenants and
+        HOA rules are the single most common way an STR investment dies</strong>. Before buying:
+        pull the recorded covenants and every amendment, read the amendment mechanism itself (how
+        easily can the rules change out from under you?), and get the HOA's current position in
+        writing.
+      </p>
+
+      <h2>The owner's pre-purchase checklist</h2>
+      <ul>
+        <li><strong>Zoning:</strong> the parcel's county or city classification, and whether nightly rental is a permitted use there today.</li>
+        <li><strong>Ordinance:</strong> the current city rental rules — minimum stays, licensing or registration, occupancy and parking limits.</li>
+        <li><strong>Covenants:</strong> the recorded restrictions, every amendment, and the amendment mechanism.</li>
+        <li><strong>Taxes:</strong> which lodging and sales taxes apply, and exactly which ones your platform remits.</li>
+        <li><strong>The dock:</strong> if guests will use it, <a href="/guides/lake-of-the-ozarks-dock-permits/">the Ameren permit and its conditions</a> apply to the structure regardless of who's standing on it.</li>
+      </ul>
+      <p>
+        Every item on that list is verifiable before closing for less than one weekend's rental
+        income — and unfixable after closing at any price. If the numbers only work as a rental,
+        the rental rules are a contract contingency, not a post-closing surprise.
+        <a href="/guides/lake-of-the-ozarks-real-estate-attorney/">More on what a legal read of a
+        Lake purchase covers.</a>
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Buying an STR property this season?</span>
+        A Missouri-licensed real estate attorney can run the four-layer check today, before your
+        contingency window closes. When this practice opens in 2027, the STR compliance check will
+        be a line on a <a href="/#rates">published flat-fee rate card</a>. The
+        <a href="/#letter">Launch Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Ordinances, tax rates, and county
+        enforcement positions change frequently — verify current rules with the county planning
+        office, the city, and the Tri-County Lodging Association before acting. Not legal advice;
+        no attorney-client relationship. The choice of a lawyer is an important decision and should
+        not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

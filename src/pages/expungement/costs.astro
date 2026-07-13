@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'How Much Does Expungement Cost in Missouri? The Real Numbers',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'The cost of Missouri expungement: statutory surcharge, filing fees, and attorney fee ranges',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How much does expungement cost in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'The statutory surcharge is $250 per petition (waivable for indigency), plus county civil filing costs that often add roughly $100–$175. Attorney fees for a straightforward petition commonly run about $750–$1,750, with felony or multi-count matters higher.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can the Missouri expungement filing fee be waived?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes — a judge may waive the $250 surcharge for petitioners who are indigent and unable to pay, using the in forma pauperis process.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="How Much Does Expungement Cost in Missouri? The Real Numbers (2026)"
+  description="Missouri expungement costs in plain English: the $250 statutory surcharge, the indigency waiver, county filing costs, and what attorneys actually charge — from $750 flat-fee services to $1,750+ for felony petitions."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · Costs · Updated July 13, 2026</span>
+      <h1>How much does expungement cost in Missouri?</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        Three layers: a $250 statutory surcharge per petition (waivable if you're indigent), county
+        civil filing costs that often add roughly $100–$175, and — if you hire one — attorney fees
+        that commonly run from about $750 for the simplest flat-fee petitions to $1,750 and up for
+        felonies. The automatic Clean Slate track, where it applies, costs nothing.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information, not a quote. Court costs vary by county and change; verify the current
+        schedule with the circuit clerk where you'll file.
+      </div>
+
+      <h2>The court's cut: what you pay no matter what</h2>
+      <p>
+        <strong>The $250 surcharge.</strong> Set by statute, per petition — and since petitions are
+        filed <a href="/expungement/process/">in each county where you were charged</a>, a
+        three-county record means three surcharges. A judge may waive it for petitioners who are
+        indigent and unable to pay. <strong>County filing costs.</strong> On top of the surcharge,
+        the county's civil filing and service costs often add roughly $100–$175 depending on the
+        courthouse — certified-mail service runs a few dollars; sheriff's service more.
+      </p>
+
+      <h2>What attorneys charge</h2>
+      <p>
+        Published Missouri numbers, so you can calibrate any quote: national flat-fee services
+        handle a standard Missouri expungement around <strong>$750–$1,000</strong> in attorney fees
+        (court costs separate); Missouri firms that publish prices commonly charge about
+        <strong>$1,750 for a misdemeanor and $2,500 for a felony</strong>, sometimes with the
+        filing fee folded in. Two questions cut through any quote: <em>Is the $250 surcharge and
+        filing cost included or extra?</em> and <em>Does the fee cover the hearing if the
+        prosecutor objects?</em> A fair flat fee answers both in writing.
+      </p>
+
+      <h2>When the cost is zero</h2>
+      <p>
+        If your record sits inside the Clean Slate law's automatic lane — certain eligible
+        nonviolent drug records — the state clears it with no petition, no surcharge, and no
+        lawyer, starting no later than January 1, 2027.
+        <a href="/expungement/clean-slate/">Here's exactly what qualifies.</a> The indigency waiver
+        covers the surcharge on the petition track, and self-representation is legal (though the
+        notice and drafting requirements are unforgiving of mistakes).
+      </p>
+
+      <h2>Is it worth it?</h2>
+      <p>
+        The arithmetic most people actually face: a record that blocks a job paying even a dollar
+        more per hour costs more every month than the entire expungement process costs once.
+        Advocates behind the Clean Slate law put the statewide cost of unexpunged eligible records
+        in the billions in suppressed annual wages. Against that, $350–$425 in court costs — or
+        even $2,000 all-in with counsel — is the cheapest raise available.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">When this practice opens</span>
+        Flat-fee expungement with the surcharge and scope spelled out in writing — the full rate
+        card publishes here in 2027. The <a href="/#letter">Launch Letter</a> is one email when it
+        does.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Fee figures are published third-party
+        benchmarks, not quotes from this site. Not legal advice; no attorney-client relationship.
+        The choice of a lawyer is an important decision and should not be based solely upon
+        advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

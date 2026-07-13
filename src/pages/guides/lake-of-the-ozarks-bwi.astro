@@ -1,0 +1,141 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'BWI at Lake of the Ozarks: What Happens After a Boating While Intoxicated Arrest',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Boating while intoxicated (BWI) arrests at Lake of the Ozarks under RSMo 306.111 and 306.112',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What happens after a BWI at Lake of the Ozarks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A first-offense BWI under RSMo 306.111 is a Class B misdemeanor — up to six months in jail and a $1,000 fine — prosecuted in the county where the stop happened. It creates a criminal record and can enhance a later DWI, though it does not go on your driving record.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can the Water Patrol stop my boat without a reason?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Effectively yes — officers may stop vessels for safety inspections without the probable cause required for a car stop. What happens after the stop, including field sobriety testing on a moving dock or boat, is where BWI cases are usually won or lost.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Does a BWI go on your driving record in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No — a BWI is not a driving offense and does not trigger the license suspension a DWI does. But it is a criminal conviction that shows on background checks and can be used to enhance penalties for a later intoxication offense.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="BWI at Lake of the Ozarks: What Actually Happens After a Boating While Intoxicated Arrest"
+  description="A first-offense BWI at Lake of the Ozarks is a Class B misdemeanor under RSMo 306.111 — up to six months and $1,000. The no-probable-cause stop, the rocking-dock field tests, what it does and doesn't do to your license, and what to do Monday morning."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Defense · Updated July 13, 2026</span>
+      <h1>BWI at the Lake: what actually happens after the stop.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        A first-offense BWI — boating while intoxicated, RSMo §306.111 — is a Class B misdemeanor:
+        up to six months in jail and a $1,000 fine, prosecuted in the county where the Water Patrol
+        stopped you. It won't suspend your driver's license. It will follow you as a criminal
+        record. And more of them happen at this Lake than anywhere else in Missouri.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri boating law, not advice about your case. BWI charges
+        carry short deadlines and fact-heavy defenses — if you were arrested this weekend, talk to
+        a Missouri-licensed defense attorney this week.
+      </div>
+
+      <h2>Why BWI is a Lake of the Ozarks specialty</h2>
+      <p>
+        The Lake concentrates the ingredients: tens of thousands of boats, a party-cove culture,
+        summer holiday enforcement waves, and the Highway Patrol's Water Patrol Division running
+        saturation patrols out of the busiest coves in the state. Holiday weekends reliably produce
+        clusters of BWI arrests here — it's a charge that barely exists in most Missouri counties
+        and is routine in Camden, Miller, and Morgan.
+      </p>
+
+      <h2>The stop: why boats are different from cars</h2>
+      <p>
+        The single biggest legal difference from a DWI: <strong>officers can stop a vessel for a
+        safety inspection without the probable cause a car stop requires.</strong> Life-jacket
+        counts, registration, equipment checks — any of it gets the Water Patrol alongside your
+        boat lawfully. That means BWI defenses rarely live where DWI defenses often do (the bad
+        stop) and instead live in everything after: the observations, the questioning, and above
+        all the field sobriety tests — administered on a rocking boat, a floating dock, or a
+        patrol vessel, to a person with lake legs, sun exposure, and a full day on the water.
+        Those conditions are not a technicality; they're the defense.
+      </p>
+
+      <h2>What a first-offense BWI actually costs</h2>
+      <p>
+        Under §306.111, a first offense is a <strong>Class B misdemeanor — up to six months in
+        jail and up to a $1,000 fine</strong> — with penalties escalating sharply for repeat
+        offenses and anything involving injury (§306.112 territory). What it does <em>not</em> do:
+        suspend your driver's license or appear on your driving record — a BWI is not a driving
+        offense, so the DWI's parallel license track doesn't apply. What it <em>does</em> do:
+        create a criminal conviction visible on employment and licensing background checks, and
+        count as an intoxication-related offense that can <strong>enhance a later DWI or BWI</strong>.
+        For anyone with a professional license, a security clearance, or a CDL, the record is the
+        real penalty.
+      </p>
+
+      <h2>The Monday-morning checklist</h2>
+      <ol>
+        <li><strong>Write down everything now</strong> — the stop's stated reason, what tests were done and where (dock, boat deck, shore), water conditions, what you'd had and when, who was aboard. Memory is evidence and it evaporates.</li>
+        <li><strong>Find your paperwork</strong> — the ticket or summons controls your court date and county. Miss the date and a warrant makes everything worse.</li>
+        <li><strong>Say nothing further to anyone official</strong> until you've talked to counsel — the case is built on statements more often than on breath numbers.</li>
+        <li><strong>Talk to a Missouri defense attorney who actually works these counties</strong> — BWI outcomes turn on local prosecutor practices, and the Camden/Miller/Morgan courthouses each have their own rhythms.</li>
+        <li><strong>Ask about the long game</strong> — how a plea would interact with your record, your job, and enhancement risk if there's ever a next time.</li>
+      </ol>
+
+      <h2>The record question, ten years out</h2>
+      <p>
+        Missouri's expungement statute excludes most intoxication-related offenses, and the
+        one-time ten-year expungement under §610.130 is written for alcohol-related
+        <em>driving</em> offenses — which makes the record consequences of a BWI plea worth
+        understanding <em>before</em> resolving the case, not after.
+        <a href="/expungement/eligibility/">Here's how Missouri's record-clearing rules actually
+        work.</a> The cheapest expungement is the conviction that never happens.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Arrested this weekend?</span>
+        Don't wait for 2027 — a Missouri-licensed defense attorney can act on the deadlines today,
+        and this page has already done your briefing. When this practice opens, BWI defense will
+        carry a <a href="/#rates">published flat fee</a> — a first for this market. The
+        <a href="/#letter">Launch Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026 — verify against the current text of
+        RSMo §§306.111–306.112 and §610.130. Not legal advice; no attorney-client relationship. The
+        choice of a lawyer is an important decision and should not be based solely upon
+        advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

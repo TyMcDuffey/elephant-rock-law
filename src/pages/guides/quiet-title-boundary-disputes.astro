@@ -1,0 +1,151 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Quiet Title and Boundary Disputes at Lake of the Ozarks: The Plain-English Guide',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Quiet title actions, boundary disputes, and adverse possession under Missouri law at Lake of the Ozarks',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What is a quiet title action in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A lawsuit asking a court to declare who actually owns a piece of property — or an interest in it — and to wipe out competing claims. It is the tool for fixing broken chains of title, old unreleased liens, heirship gaps, quitclaim-deed chains, and boundary lines the paperwork never settled.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How does adverse possession work in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Under Missouri law, possession that is actual, open and notorious, exclusive, hostile, and continuous for ten years can ripen into ownership — which is how a fence, driveway, or seawall in the wrong place for a decade can quietly move a boundary line.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What should I do first in a boundary dispute?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Get a current survey from a licensed Missouri surveyor before anything else. The survey converts an argument into a document — and most boundary disputes settle on the survey and the recorded plats without a lawsuit ever being filed.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Quiet Title & Boundary Disputes at Lake of the Ozarks — The Plain-English Guide"
+  description="Quiet title actions and boundary fights at Lake of the Ozarks: why 1920s plats, quitclaim chains, and heirship gaps make the Lake a title-problem factory, Missouri's ten-year adverse possession rule, and the survey-first playbook."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Real Estate Litigation · Updated July 13, 2026</span>
+      <h1>Quiet title and boundary fights: fixing what the Lake's paperwork broke.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        A quiet title action is a lawsuit that asks a judge to declare who actually owns a piece of
+        property and to erase every competing claim. At Lake of the Ozarks — where the shoreline
+        was platted in a 1930s land rush, lots have passed through generations of quitclaim deeds,
+        and half the fences were placed by memory — it's less an exotic remedy than routine
+        maintenance the market deferred for ninety years.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri law, not advice about your land. Title and boundary
+        matters turn entirely on the recorded documents and the survey — the specifics decide
+        everything.
+      </div>
+
+      <h2>Why the Lake is a title-problem factory</h2>
+      <p>
+        The Lake's property records carry the fingerprints of how fast it was born. The water rose
+        in 1931 over towns, farms, and section lines; the shoreline was subdivided in waves by
+        developers working from plats of varying quality; and generations of Lake lots have since
+        changed hands informally — quitclaim deeds between relatives, handshake conveyances,
+        estates that never went through probate, "the family's always owned that strip." Add
+        seasonal owners who visit twelve weekends a year and improvements built to the water's
+        edge, and you get the classic Lake inventory: gaps and overlaps between adjacent plats,
+        driveways and wells that sit partly on the neighbor's ground, decades-old deeds of trust
+        never formally released, missing heirs holding fractional interests, and legal
+        descriptions that don't quite close. None of it matters — until a sale, a refinance, a
+        build, or a new neighbor makes it matter all at once.
+      </p>
+
+      <h2>What a quiet title action actually does</h2>
+      <p>
+        It's the court system's eraser. You file in the circuit court of the county where the land
+        sits, name everyone who might claim an interest — known neighbors, unknown heirs, defunct
+        lenders, "all persons unknown" served by publication — lay out your chain of title, and
+        ask the court to declare your ownership and extinguish the rest. For the common Lake
+        scenarios (a stale lien, a quitclaim chain, an heirship gap, a plat overlap), the matter
+        is often <strong>uncontested</strong>: the defendants are ghosts, nobody answers, and the
+        judgment cleans the title on the papers. Contested cases — where a live neighbor fights
+        back — are real litigation, with surveys, experts, and trials. Either way, the endgame is
+        the same document: a recorded judgment that title insurers and buyers will honor, which is
+        the whole point.
+      </p>
+
+      <h2>The ten-year rule that moves boundary lines</h2>
+      <p>
+        Missouri's adverse possession doctrine is the quiet engine under most boundary fights:
+        possession that is <strong>actual, open and notorious, exclusive, hostile, and continuous
+        for ten years</strong> can ripen into ownership. In practice at the Lake: the fence your
+        neighbor's predecessor set three feet over in 2011, the seawall and patio built to the
+        wrong pin, the driveway everyone's used since the Clinton administration — after a decade,
+        the law may treat the line where the <em>use</em> is, not where the plat says. The rule
+        cuts both ways: it can be your claim or your exposure, which is why "we've always mowed to
+        there" is simultaneously the most common thing said in these disputes and the least
+        reliable.
+      </p>
+
+      <h2>The boundary-dispute playbook, in order</h2>
+      <ol>
+        <li><strong>Survey first, always.</strong> A current survey by a licensed Missouri surveyor converts an argument into a document. Most disputes end here — one side discovers they're wrong, quietly.</li>
+        <li><strong>Pull the paper.</strong> Both chains of title, the recorded plats, and any old surveys from the Recorder of Deeds — at the Lake, the plat history is often where the original sin lives.</li>
+        <li><strong>Talk before filing.</strong> A boundary-line agreement or a corrective deed, recorded, fixes many disputes for a fraction of litigation — and preserves the neighbor relationship you'll have for decades.</li>
+        <li><strong>Mind the clock.</strong> If someone's encroachment is maturing toward the ten-year mark, silence is a strategy — theirs. Written objection, permission granted in writing (which defeats "hostile"), or suit stops the ripening.</li>
+        <li><strong>Quiet title as the closer.</strong> When agreement fails or the defendants are ghosts, the action settles it permanently — and pairs naturally with resolving <a href="/guides/lake-of-the-ozarks-dock-permits/">the dock and shoreline layer</a>, since frontage fights and boundary fights at the Lake are usually the same fight.</li>
+      </ol>
+
+      <h2>What these matters tend to involve</h2>
+      <p>
+        Costs scale with contest: an uncontested curative action is a defined-scope project —
+        filing fees run in the low hundreds, service by publication adds a little, and the work is
+        mostly careful drafting and diligent notice. A contested boundary trial is a different
+        animal entirely, with surveys, expert testimony, and unpredictable scope. The honest
+        framing: the uncontested version is the cheapest permanent fix in real estate law, and the
+        contested version is expensive enough that step three of the playbook deserves a real
+        effort first.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Title problem surfacing in a sale or build right now?</span>
+        A Missouri-licensed real estate attorney can start the curative work today — these matters
+        run on court timelines, so earlier is cheaper. When this practice opens in 2027,
+        uncontested quiet title will carry a <a href="/#rates">published flat fee</a>. The
+        <a href="/#letter">Launch Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026. Adverse possession elements and
+        limitation periods are fact-intensive — verify against current Missouri law before acting.
+        Not legal advice; no attorney-client relationship. The choice of a lawyer is an important
+        decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

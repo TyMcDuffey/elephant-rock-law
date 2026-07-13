@@ -1,0 +1,146 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Who Qualifies for Expungement in Missouri? Waiting Periods, Lifetime Limits, and Exclusions',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-13',
+  dateModified: '2026-07-13',
+  about: 'Missouri expungement eligibility under RSMo 610.140 and 610.130',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How long do I have to wait to expunge my record in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Generally one year after completing the sentence for an eligible misdemeanor, three years for an eligible felony, and eighteen months for an arrest that never led to conviction, under RSMo 610.140.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How many offenses can be expunged in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Missouri law caps expungement at three misdemeanors and two felonies per lifetime, with an exception for offenses that were part of the same course of criminal conduct.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can a DWI be expunged in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Not under the general statute — but RSMo 610.130 allows a one-time expungement of a first alcohol-related driving offense after ten years, if there have been no other alcohol-related offenses before or since and the driver did not hold a CDL.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Who Qualifies for Missouri Expungement? Waiting Periods, Lifetime Limits & Exclusions"
+  description="Missouri expungement eligibility in plain English: the 1-year and 3-year waiting periods under RSMo 610.140, the 3-misdemeanor/2-felony lifetime limits, what can never be expunged, and the ten-year DWI rule."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · Eligibility · Updated July 13, 2026</span>
+      <h1>Who qualifies for expungement in Missouri?</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        Most nonviolent Missouri records can be expunged after a waiting period: generally one year
+        after the sentence is complete for eligible misdemeanors, three years for eligible
+        felonies, and eighteen months for arrests that never became convictions — capped at three
+        misdemeanors and two felonies per lifetime under RSMo §610.140.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information, not advice about your record. "Eligible" does a lot of work in this
+        area of law — the exclusion list is long and the details decide everything.
+      </div>
+
+      <h2>How long do I have to wait to expunge my record in Missouri?</h2>
+      <p>
+        The clock starts when you're fully off paper — jail served, probation done, fines and
+        restitution paid. From that point: <strong>one year</strong> for an eligible misdemeanor,
+        municipal offense, or infraction; <strong>three years</strong> for an eligible felony. For
+        an <strong>arrest that never led to a conviction</strong>, the wait is eighteen months from
+        the arrest, provided no charges are pending. These are minimums, not deadlines — a
+        twenty-year-old record is just as filable as a four-year-old one. A new charge during the
+        waiting period generally restarts the clock.
+      </p>
+
+      <h2>How many offenses can be expunged in Missouri?</h2>
+      <p>
+        <strong>Three misdemeanors and two felonies, per lifetime.</strong> Infractions don't count
+        against the caps. The important exception: multiple offenses that were part of the same
+        course of criminal conduct can be treated together. The new Clean Slate automatic system
+        counts against these same caps — an automatic clearing uses up one of your lifetime slots
+        just like a petition does, which matters if you're strategizing about a record with several
+        entries. <a href="/expungement/clean-slate/">How the automatic system works.</a>
+      </p>
+
+      <h2>What can never be expunged in Missouri?</h2>
+      <p>
+        The statute excludes a long list regardless of time passed: dangerous felonies, offenses
+        requiring sex-offender registration, violent offenses, offenses against children, most
+        intoxication-related driving offenses (with the §610.130 exception below), and dozens of
+        specifically enumerated crimes. Domestic assault, most weapons offenses, and any Class A
+        felony are out. If your record includes anything on the exclusion list, that entry stays —
+        though other eligible entries on the same record may still clear.
+      </p>
+
+      <h2>Can a DWI be expunged in Missouri?</h2>
+      <p>
+        Not under §610.140 — but <strong>RSMo §610.130 allows a one-time expungement of a
+        first-time alcohol-related driving offense after ten years</strong>, if you've had no other
+        alcohol-related enforcement contacts before or since, the offense was a misdemeanor or
+        county/municipal violation, and you weren't driving commercially. It's narrow, it's once
+        per lifetime, and it is <em>not</em> part of the automatic Clean Slate system — it stays
+        petition-only, judge and all. For the person it fits, it's one of the most underused fresh
+        starts in Missouri law.
+      </p>
+
+      <h2>Does an expunged record really disappear?</h2>
+      <p>
+        A sealed record stops appearing on the background checks most employers and landlords run,
+        and in most situations you can lawfully respond as if the offense never happened. Certain
+        doors still see sealed records — some professional licensing boards, law enforcement
+        applications, and specific statutory carve-outs — which is exactly the kind of detail worth
+        confirming for your situation before relying on it.
+      </p>
+
+      <h2>Next steps</h2>
+      <p>
+        If the timeline and caps look right for your record, read
+        <a href="/expungement/process/">how the petition process actually works</a> and
+        <a href="/expungement/costs/">what it costs</a>. If you're wondering whether the state will
+        just clear it for you, start with
+        <a href="/expungement/clean-slate/">the Clean Slate breakdown</a>.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">If a background check is blocking you right now</span>
+        A Missouri-licensed attorney can evaluate eligibility and file today. If you can wait, the
+        <a href="/#letter">Launch Letter</a> is one email when flat-fee expungement work opens here
+        in 2027.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 13, 2026 — Missouri's expungement statute has
+        changed repeatedly and will again; verify against the current text of RSMo 610.140 and
+        610.130. Not legal advice; no attorney-client relationship. The choice of a lawyer is an
+        important decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>
