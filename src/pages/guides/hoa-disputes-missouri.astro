@@ -1,0 +1,139 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'HOA Disputes in Missouri: The Owner-Side Guide to Fighting (and Reading) Your Association',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-14',
+  dateModified: '2026-07-14',
+  about: 'Homeowner and condo association disputes under Missouri law, owner-side',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'What can I do if my HOA is enforcing rules unfairly in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Start with the documents: the recorded declaration, bylaws, and rules define what the board may actually do, and Missouri courts construe restrictions on land use strictly. The practical ladder is records request, written objection, the association\u2019s own hearing or appeal process, the ballot at the next election, and litigation last.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can a Missouri HOA put a lien on my house?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Generally yes, for unpaid assessments where the recorded declaration provides for it — and assessment liens can escalate toward foreclosure. Assessment disputes are the one HOA fight where ignoring the mail is genuinely dangerous.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="HOA Disputes in Missouri: The Owner-Side Guide"
+  description="Fighting or just surviving your association at the Lake: how Missouri treats covenants, what boards can actually enforce, the assessment-lien danger, condo vs. subdivision rules, and the owner's escalation ladder."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · HOA · Updated July 14, 2026</span>
+      <h1>HOA disputes, owner-side: reading the documents before fighting the board.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        An HOA fight is a contract fight wearing a neighborhood's face. The recorded declaration,
+        bylaws, and rules are the contract; the board's power begins and ends there; and Missouri
+        courts have long construed restrictions on the free use of land strictly. Which means the
+        first move in every association dispute is the least dramatic one: read the documents like
+        a lawyer would.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri association law, not advice about your dispute. Every
+        association's authority is defined by its own recorded documents — outcomes vary with the
+        paperwork, not the outrage.
+      </div>
+
+      <h2>What your HOA can actually do — and where the power comes from</h2>
+      <p>
+        Everything flows from the <strong>recorded declaration</strong> (the covenants that run
+        with your land), the <strong>bylaws</strong> (how the association operates), and the
+        <strong>rules</strong> the board adopts under whatever authority those first two grant.
+        Missouri layers on a split: condominiums created after the early 1980s fall under the
+        state's condominium act (RSMo Chapter 448), which adds statutory rights around records,
+        meetings, and assessments — while ordinary subdivisions and older regimes run almost
+        entirely on their own documents plus general contract and nonprofit law. The practical
+        upshot for an owner: a board demanding something the declaration never authorized isn't
+        enforcing the rules, it's improvising — and strict construction means ambiguity generally
+        breaks toward the owner's free use, not the association's control.
+      </p>
+
+      <h2>The usual fights at the Lake</h2>
+      <p>
+        <strong>Rentals</strong> — minimum stays and STR bans, covered in depth in
+        <a href="/guides/lake-of-the-ozarks-short-term-rental-rules/">the STR guide</a>, plus the
+        amendment fights when a supermajority changes the rules mid-ownership.
+        <strong>Architectural control</strong> — the approval you didn't get, the approval the
+        neighbor got for the same thing, and whether the committee followed its own procedures.
+        <strong>Docks and slips</strong> — assignments, waitlists, and community structures where
+        the covenants meet <a href="/guides/lake-of-the-ozarks-easements-lake-access/">the access
+        easements</a> and the Ameren permit. <strong>Selective enforcement</strong> — rules applied
+        to you and slept on for others, which can undercut the association's position.
+        <strong>Assessments</strong> — the dangerous one, below.
+      </p>
+
+      <h2>Can the HOA put a lien on my house?</h2>
+      <p>
+        For unpaid assessments, generally yes — where the declaration provides for it, and it
+        usually does. Assessment liens accrue costs and fees, cloud the title, and can escalate
+        toward foreclosure. This makes assessments the one association fight where the standard
+        advice inverts: <strong>pay under protest and dispute afterward</strong> beats withholding
+        payment to make a point, because the lien machinery doesn't care that you were right about
+        the fence. Dispute the charge in writing, demand the accounting, and keep your own ledger —
+        but keep the account current while you do.
+      </p>
+
+      <h2>The owner's escalation ladder</h2>
+      <ol>
+        <li><strong>Get the full document set:</strong> recorded declaration and every amendment (Recorder of Deeds), bylaws, current rules, and the budget. You cannot fight what you haven't read.</li>
+        <li><strong>Records request in writing:</strong> minutes, votes, enforcement history on your issue — condo owners have statutory access; subdivision owners rely on the bylaws and pressure.</li>
+        <li><strong>Written objection</strong> that cites the documents — boards fold fastest when an owner quotes the declaration back accurately.</li>
+        <li><strong>Use the internal process:</strong> the hearing, appeal, or variance procedure the documents provide. Skipping it weakens any later suit.</li>
+        <li><strong>The ballot:</strong> boards are elected, quorums at the Lake are thin, and three organized owners at an annual meeting change more than most lawsuits.</li>
+        <li><strong>Litigate last</strong> — declaratory judgment on what the covenants mean, or defense of the association's enforcement action — with the strict-construction rule as the owner's structural ally.</li>
+      </ol>
+
+      <h2>Buying into an association? Read backward from the fights</h2>
+      <p>
+        Every dispute above was visible in the documents before closing: the amendment threshold,
+        the assessment history, the enforcement pattern in the minutes. That's why the covenant
+        read sits in <a href="/guides/buying-a-lake-house-missouri/">the lake-buyer checklist</a> —
+        the cheapest HOA dispute is the one you priced into the offer.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Board letter on the counter right now?</span>
+        A Missouri-licensed attorney can read your documents against the demand this week —
+        especially before any assessment deadline. When this practice opens in 2027, the
+        owner-side document review will carry a <a href="/#rates">published flat fee</a>. The
+        <a href="/#letter">Launch Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 14, 2026. Association authority is
+        document-specific and Missouri's statutory coverage differs for condominiums versus
+        subdivisions — verify against your recorded documents and current law. Not legal advice;
+        no attorney-client relationship. The choice of a lawyer is an important decision and
+        should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

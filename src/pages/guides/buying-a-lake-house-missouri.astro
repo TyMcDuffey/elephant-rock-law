@@ -1,0 +1,145 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Buying a Lake House in Missouri: The Legal Checklist Nobody Hands You at the Showing',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-14',
+  dateModified: '2026-07-14',
+  about: 'Legal due diligence for buying lakefront and lake-area property at Lake of the Ozarks, Missouri',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Do I need a lakefront property attorney in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Missouri does not require one — most deals close through a title company. But lakefront purchases stack risks ordinary deals lack: dock permits that must transfer, shoreline rules under Ameren\u2019s federal license, access easements, STR covenants, and old plat lines. A flat-fee legal review before signing is the cheapest insurance in the transaction.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What should I check before buying a house at Lake of the Ozarks?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Six things beyond the inspection: the Ameren dock permit and its transfer, legal access to the water and the road, the recorded covenants (especially rental restrictions), a current survey, the title history including quitclaim chains, and — if the numbers depend on renting — the town and county short-term rental rules.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Buying a Lake House in Missouri: The Legal Checklist Nobody Hands You"
+  description="The lakefront due-diligence stack for Lake of the Ozarks buyers: the dock permit transfer, the 662-foot shoreline layer, access easements, STR covenants, surveys, quitclaim-chain titles — and when a lakefront property attorney earns the fee."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Buying · Updated July 14, 2026</span>
+      <h1>Buying a lake house: the checklist nobody hands you at the showing.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        A Lake of the Ozarks purchase is an ordinary Missouri closing wearing four extra layers of
+        risk: a dock governed by a utility's federal license, access that may cross other people's
+        land, covenants that can kill your rental math, and title lines drawn in a 1930s land
+        rush. The inspection finds the bad roof. This checklist finds everything else.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information for Lake buyers, not advice about your deal. Every item below is
+        verifiable during your contingency window for less than a weekend's rental income — and
+        mostly unfixable after closing at any price.
+      </div>
+
+      <h2>Do I need a lakefront property attorney in Missouri?</h2>
+      <p>
+        Legally, no — Missouri closings run through title companies, and thousands of clean
+        in-town deals a year never involve a lawyer.
+        <a href="/guides/lake-of-the-ozarks-real-estate-attorney/">The full breakdown of that
+        question is here</a>, but the lakefront answer compresses to this: the title company works
+        for the transaction and insures the title; nobody at the table is checking whether the
+        dock is legal, the access is recorded, or the covenants allow your plans — unless someone
+        is hired to. On waterfront and second-tier deals, a flat-fee legal read of the contract,
+        the title commitment, and the layers below is the rare insurance that costs less than the
+        thing it insures against.
+      </p>
+
+      <h2>Layer one: the dock, and the permit that doesn't follow the deed</h2>
+      <p>
+        Every dock at the Lake needs an Ameren permit, the shoreline sits inside a federal project
+        boundary, and <strong>the permit must be transferred at the sale</strong> — it doesn't ride
+        along automatically. Buy a place with an unpermitted or non-compliant dock and you inherit
+        the exposure the day you close. Demand the permit file, verify compliance, and make the
+        transfer a contract term. <a href="/guides/lake-of-the-ozarks-dock-permits/">The full
+        dock-and-shoreline guide is here.</a>
+      </p>
+
+      <h2>Layer two: access — to the water and to the road</h2>
+      <p>
+        "Lake access" in a listing means a legal right exists somewhere — a recorded easement, a
+        plat dedication, community covenants — or it means a habit that dies with the friendly
+        neighbor who allowed it. Same for shared drives and the Lake's platted-but-private roads.
+        Verify the recorded right, not the story.
+        <a href="/guides/lake-of-the-ozarks-easements-lake-access/">The easement guide walks every
+        version.</a>
+      </p>
+
+      <h2>Layer three: the covenants — read them like they're hostile</h2>
+      <p>
+        Recorded covenants outrank your plans. Rental minimums and STR bans, dock and slip rules,
+        architectural approvals, assessment machinery — all of it binds you the moment you close,
+        and the amendment clause tells you how easily the rules can change afterward. If the
+        purchase pencils only as a rental,
+        <a href="/guides/lake-of-the-ozarks-short-term-rental-rules/">the four-layer STR check</a>
+        is a contingency item, and <a href="/guides/hoa-disputes-missouri/">the HOA guide</a>
+        covers what living under a board actually means.
+      </p>
+
+      <h2>Layer four: the dirt itself — surveys and the title behind the title</h2>
+      <p>
+        Lake lots were platted fast and conveyed casually for ninety years — quitclaim chains,
+        estates that skipped probate, fences placed by memory. A current survey and a real read of
+        the title commitment's exceptions catch the boundary overlaps and stale interests that
+        <a href="/guides/quiet-title-boundary-disputes/">become quiet-title work later</a>. And if
+        the seller offers financing as a <strong>contract for deed</strong>, treat it as its own
+        legal event — <a href="/guides/missouri-contract-for-deed/">the new Missouri rules and old
+        risks are here</a>.
+      </p>
+
+      <h2>The out-of-state buyer's compressed version</h2>
+      <p>
+        Most Lake buyers are closing from St. Louis or Kansas City on a place they've seen twice.
+        The remote-buyer discipline: get every document above <em>during the contingency window</em>,
+        insist on the permit transfer and survey as contract terms rather than promises, wire
+        funds only to instructions verified by phone at a number you found independently, and put
+        one professional on the deal whose only client is you. That last one is the entire
+        argument for the lakefront legal review — everyone else at the table gets paid when it
+        closes; the reviewer gets paid to find the reason it shouldn't.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Offer accepted and the clock running?</span>
+        A Missouri-licensed real estate attorney can run this whole checklist inside a normal
+        contingency window. When this practice opens in 2027, the lakefront purchase review will
+        be a single line on a <a href="/#rates">published flat-fee rate card</a>. The
+        <a href="/#letter">Launch Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 14, 2026. Not legal advice; no
+        attorney-client relationship. The choice of a lawyer is an important decision and should
+        not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

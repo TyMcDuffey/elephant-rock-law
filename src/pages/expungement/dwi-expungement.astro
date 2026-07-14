@@ -1,0 +1,146 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'DWI Expungement in Missouri: The Ten-Year Rule Under RSMo 610.130, Explained',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-14',
+  dateModified: '2026-07-14',
+  about: 'Expunging a first-offense DWI in Missouri under RSMo 610.130',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'How do you get a DWI off your record in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Through RSMo 610.130 — a one-time petition available ten years after a first-time alcohol-related driving offense, if it was a misdemeanor or county/municipal violation, there have been no other alcohol-related offenses before or since, none is pending, and the offense did not involve commercial driving. It is petition-only: Missouri\u2019s new automatic Clean Slate system does not cover DWI.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Is DWI expungement automatic in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'No. The Clean Slate law\u2019s automatic system centers on eligible nonviolent drug records. The ten-year DWI expungement under RSMo 610.130 requires a filed petition and a judge\u2019s order, exactly as before.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How many times can you expunge a DWI in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Once, ever. Section 610.130 is a one-per-lifetime remedy, and a second alcohol-related offense at any point — before or after — takes it off the table.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="DWI Expungement in Missouri: The Ten-Year Rule (RSMo 610.130), Explained"
+  description="How to get a DWI off your record in Missouri: the one-time, ten-year expungement under RSMo 610.130 — who qualifies, the CDL exclusion, why it's not part of the automatic Clean Slate system, and how the petition works."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Expungement Hub · DWI · Updated July 14, 2026</span>
+      <h1>Getting a DWI off your record in Missouri: the ten-year rule.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · <a href="/expungement/">Back to the hub</a></p>
+
+      <p class="lede">
+        Missouri gives a first-time DWI exactly one exit, and it's a patient one: RSMo §610.130
+        allows a <strong>one-time expungement, ten years after the offense</strong> — if it was
+        your first, it stayed a misdemeanor or municipal violation, nothing alcohol-related has
+        happened since, and you weren't driving commercially. Miss any element and the record
+        stays; meet them all and one of the most underused fresh starts in Missouri law is sitting
+        there waiting to be filed.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about §610.130, not advice about your record. "Alcohol-related
+        enforcement contact" is a broader category than most people assume — administrative
+        license actions count against you too, which is why eligibility deserves a careful read of
+        your full driving and court history before anyone files anything.
+      </div>
+
+      <h2>How do you get a DWI off your record in Missouri?</h2>
+      <p>
+        Not through the general expungement statute — §610.140 excludes most intoxication-related
+        driving offenses. The route is §610.130, and its checklist is short and strict:
+        (1) a <strong>first</strong> alcohol-related driving offense; (2) charged as a misdemeanor
+        or a county/municipal ordinance violation — felonies don't qualify; (3) <strong>ten
+        years</strong> have passed; (4) <strong>no other alcohol-related offense</strong> before or
+        since, and none pending; and (5) the offense didn't involve operating a commercial vehicle
+        or holding commercial driving privileges. Clear all five and the court is directed toward
+        relief; the granted order restores you, for most purposes, to the status you held before
+        the case existed.
+      </p>
+
+      <h2>Is DWI expungement automatic now?</h2>
+      <p>
+        No — and this is the single most common post-2026 confusion. Missouri's new
+        <a href="/expungement/clean-slate/">Clean Slate automatic system</a> centers on eligible
+        nonviolent drug records; DWI is not in the automatic lane and never was in the bill's
+        design. §610.130 remains <strong>petition-only</strong>: you file, notice goes out, and a
+        judge signs the order. Anyone waiting for the state to clear a ten-year-old DWI on its own
+        will be waiting forever.
+      </p>
+
+      <h2>The one-per-lifetime catch</h2>
+      <p>
+        This remedy exists once. Use it, and no future alcohol-related offense can ever be cleared —
+        in fact, a second offense <em>after</em> a granted expungement can undo the relief. That's
+        also why the sequencing matters for anyone currently facing a charge: the cheapest
+        expungement is the conviction that never happens, and a plea taken today shapes what
+        §610.130 can do a decade from now.
+        <a href="/guides/lake-of-the-ozarks-bwi/">The BWI guide covers that conversation for the
+        boat-side version.</a>
+      </p>
+
+      <h2>How the petition actually runs</h2>
+      <p>
+        Mechanically it mirrors the <a href="/expungement/process/">general process</a>: file in
+        the court where the offense happened, name the agencies holding the records, serve notice,
+        and appear if the court sets a hearing. Build the file first — the court records, the
+        driving record from the Department of Revenue, and proof the ten years ran clean — because
+        petitions fail on history far more often than on law. Costs track the
+        <a href="/expungement/costs/">usual stack</a>: court costs plus attorney fees if you hire
+        one, with the ten-year lookback making the eligibility review the part worth paying for.
+      </p>
+
+      <h2>What it changes when it's granted</h2>
+      <p>
+        The conviction comes off the background checks most employers, landlords, and insurers
+        run, and in most contexts you may lawfully respond as if it never occurred. The usual
+        carve-outs apply — certain licensing, law-enforcement, and statutory contexts still see
+        closed records — and the practical advice is the same as everywhere in
+        <a href="/expungement/eligibility/">this hub</a>: keep a certified copy of the order
+        forever, because stale databases outlive court orders.
+      </p>
+
+      <div class="callout oxide">
+        <span class="k">Ten years behind you and a background check ahead?</span>
+        A Missouri-licensed attorney can run the eligibility review and file today. When this
+        practice opens in 2027, the §610.130 petition will carry a
+        <a href="/#rates">published flat fee</a>. The <a href="/#letter">Launch Letter</a> is one
+        email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 14, 2026 — verify against the current text of
+        RSMo §610.130 before relying on any element. Not legal advice; no attorney-client
+        relationship. The choice of a lawyer is an important decision and should not be based
+        solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

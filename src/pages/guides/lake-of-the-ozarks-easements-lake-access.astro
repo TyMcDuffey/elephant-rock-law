@@ -1,0 +1,152 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const schema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: 'Easements and Lake Access at Lake of the Ozarks: Who Can Cross Whose Land to Reach the Water',
+  author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
+  datePublished: '2026-07-14',
+  dateModified: '2026-07-14',
+  about: 'Access easements, lake-access lots, community docks, and prescriptive easements under Missouri law at Lake of the Ozarks',
+});
+
+const faqSchema = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Do I have lake access rights if my property is not on the water?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Only if a right exists on paper or has ripened by law — a recorded easement, a plat dedication, subdivision covenants granting community access, or in rare cases a prescriptive easement earned by ten years of open, continuous use. "Everyone\u2019s always walked down there" is a story, not a property right, until the documents or the decade say otherwise.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'What is a prescriptive easement in Missouri?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'A right of use earned by using someone else\u2019s land in a way that is continuous, uninterrupted, visible, and adverse for ten years. Unlike adverse possession it does not transfer ownership — it locks in the use, like a path or driveway.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can a neighbor block a community dock or access path?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Not if the access is a valid recorded easement or plat-dedicated common area — those rights run with the land and bind new owners. The fight is usually over what the document actually granted: where the path runs, who maintains it, and whether parking, docks, or improvements were ever included.',
+      },
+    },
+  ],
+});
+---
+
+<Base
+  title="Easements & Lake Access at Lake of the Ozarks — Who Can Cross Whose Land"
+  description="Second-tier lots, community docks, shared drives, and paths to the water: how access easements work at Lake of the Ozarks, Missouri's ten-year prescriptive easement rule, and why 'we've always used it' isn't a property right."
+  schema={schema}
+>
+  <script type="application/ld+json" set:html={faqSchema} />
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Guide · Access & Easements · Updated July 14, 2026</span>
+      <h1>Easements and lake access: who gets to cross whose land to reach the water.</h1>
+      <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
+
+      <p class="lede">
+        Half the property at the Lake isn't on the water — it reaches the water across somebody
+        else's ground. That crossing is either a recorded legal right or a neighborly habit, and
+        the difference only shows up at the worst possible moments: a sale, a new owner, a fence,
+        or a fight. Here's how access rights actually work in Missouri.
+      </p>
+
+      <div class="callout">
+        <span class="k">Read me first</span>
+        General information about Missouri easement law, not advice about your access. These
+        disputes turn entirely on the recorded documents and the history of use — the specifics
+        decide everything.
+      </div>
+
+      <h2>Do I have lake access if I'm not on the water?</h2>
+      <p>
+        Only if the right exists somewhere the law can see it. The legitimate sources, roughly in
+        order of strength: an <strong>express easement</strong> — a recorded document granting the
+        crossing, which runs with the land and binds every future owner; a <strong>plat
+        dedication</strong> — the subdivision's recorded plat setting aside a common area, walkway,
+        or "lake access" strip for lot owners; <strong>covenants</strong> granting community access
+        or dock rights as part of the subdivision regime; and, at the bottom of the stack, rights
+        that <em>ripen by conduct</em> — the prescriptive easement. "Second-tier with lake access"
+        in a listing means one of these exists — and verifying <em>which</em> one, in writing,
+        before closing is the whole game. <a href="/guides/buying-a-lake-house-missouri/">More in
+        the lake-buyer guide.</a>
+      </p>
+
+      <h2>The ten-year rule: prescriptive easements</h2>
+      <p>
+        Missouri lets a use harden into a right: crossing land in a way that is
+        <strong>continuous, uninterrupted, visible, and adverse for ten years</strong> can create a
+        prescriptive easement — the path stays, legally, whether the owner likes it or not. It's
+        the cousin of <a href="/guides/quiet-title-boundary-disputes/">adverse possession</a>, with
+        one big difference: it locks in the <em>use</em>, not the ownership. Two practical edges,
+        cutting opposite directions. If you're the one crossing: a decade of open use may already
+        protect you — but permission defeats "adverse," so a friendly "sure, use it anytime" in
+        writing from the owner actually <em>weakens</em> a prescriptive claim while a license
+        lasts. If you're the one being crossed: silence is how you lose. A written objection,
+        written permission, or a barrier before year ten each stop the clock in different ways —
+        which one fits is exactly the kind of call to make with counsel, early.
+      </p>
+
+      <h2>Community docks: the Lake's favorite group project and group fight</h2>
+      <p>
+        Subdivision docks sit at the intersection of three legal layers — the recorded easement or
+        common area that gets people to the shoreline, the covenants that say who may use the dock
+        and who pays for it, and <a href="/guides/lake-of-the-ozarks-dock-permits/">the Ameren
+        permit</a> that lets the structure exist at all. The classic disputes: slip assignments
+        that were handshakes two owners ago, maintenance bills nobody agreed to in writing, a
+        "community" dock permitted in one lot owner's name, and access strips that were platted
+        four feet wide in 1958 and paved eight feet wide since. Every one of those resolves faster
+        with the documents on the table — the plat, the covenants, the permit file — and slower
+        with a lawyer's letter fired before anyone pulled them.
+      </p>
+
+      <h2>Shared drives, landlocked lots, and the roads nobody owns</h2>
+      <p>
+        The same rules govern the ground side. Shared driveways need recorded reciprocal easements
+        with maintenance terms, or they become annual gravel-bill arguments. A genuinely
+        landlocked parcel may have an <strong>easement by necessity</strong> — Missouri implies
+        access where a severed parcel would otherwise be unreachable — but proving it is
+        litigation, not a phone call, which is why "the access is implied" is the most expensive
+        sentence in rural real estate. And the Lake's private subdivision roads occupy their own
+        gray zone: platted but never accepted by the county, maintained by whoever's angriest that
+        year. Whether your deed carries road rights, and who owes upkeep, lives in the plat and
+        covenants — not in memory.
+      </p>
+
+      <h2>The playbook when access is disputed</h2>
+      <ol>
+        <li><strong>Pull the paper first:</strong> your deed, the other parcel's deed, the recorded plat, the covenants, and any recorded easements — all at the Recorder of Deeds. Most fights end here.</li>
+        <li><strong>Map the history of use:</strong> when it started, how open it's been, whether permission was ever given. Dates make or break the ten-year analysis.</li>
+        <li><strong>Get a survey</strong> if the dispute involves where the easement actually runs.</li>
+        <li><strong>Paper the resolution:</strong> a recorded easement agreement or boundary-line fix beats a truce nobody wrote down — the next owner isn't bound by your handshake.</li>
+        <li><strong>Litigate last:</strong> declaratory and <a href="/guides/quiet-title-boundary-disputes/">quiet title</a> actions settle it permanently when nothing else will.</li>
+      </ol>
+
+      <div class="callout oxide">
+        <span class="k">Access question inside a live deal?</span>
+        A Missouri-licensed real estate attorney can verify the recorded rights before your
+        contingency window closes. When this practice opens in 2027, easement review will sit on a
+        <a href="/#rates">published flat-fee rate card</a>. The <a href="/#letter">Launch
+        Letter</a> is one email when the doors open.
+      </div>
+
+      <p class="fine">
+        Educational content only, current as of July 14, 2026. Easement doctrine is fact-intensive
+        and the elements are unforgiving — verify against current Missouri law before acting. Not
+        legal advice; no attorney-client relationship. The choice of a lawyer is an important
+        decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>

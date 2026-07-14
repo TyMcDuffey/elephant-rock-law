@@ -1,0 +1,82 @@
+---
+import Base from '../layouts/Base.astro';
+
+// EDITOR NOTE (Ty): Review before relying — this is written to match how the
+// site actually works today (static pages, Launch Letter emails in Cloudflare
+// KV, Cloudflare Web Analytics). If you add tools, forms, or an ESP later,
+// update this page the same day.
+---
+
+<Base
+  title="Privacy Policy — Elephant Rock Law"
+  description="The plain-English privacy policy for elephantrocklaw.com: what's collected (almost nothing), where Launch Letter emails live, and how to be deleted."
+>
+  <section>
+    <div class="wrap prose">
+      <span class="eyebrow">Privacy · Effective July 14, 2026</span>
+      <h1>Privacy, in plain English.</h1>
+
+      <p class="lede">
+        This site collects almost nothing, sells absolutely nothing, and runs no advertising. The
+        full accounting takes about two minutes to read, which is the point.
+      </p>
+
+      <h2>What this site collects</h2>
+      <p>
+        <strong>The Launch Letter email — only if you give it.</strong> If you join the Launch
+        Letter, your email address is stored in Cloudflare Workers KV (Cloudflare, Inc.'s
+        infrastructure, U.S.-based) for exactly one purpose: sending you one email when the
+        practice opens, plus announcements of new free tools and guides if you'd want them. It is
+        never sold, rented, shared, or used for advertising.
+        <strong>Anonymous traffic analytics.</strong> The site uses Cloudflare Web Analytics, a
+        privacy-first tool that works without cookies and without fingerprinting — it tells me
+        which pages get read, not who read them. <strong>Standard server logs.</strong> Cloudflare,
+        which hosts this site, processes technical data (IP addresses, request logs) to serve and
+        secure it, under Cloudflare's own privacy policy.
+      </p>
+
+      <h2>What this site does not do</h2>
+      <p>
+        No advertising or ad networks. No sale or sharing of personal information. No tracking
+        cookies set by this site. No social-media pixels. No purchase of data about visitors. The
+        free tools — like the lien deadline calculator — run entirely in your browser: dates you
+        enter are computed on your device and never sent anywhere.
+      </p>
+
+      <h2>Email and contact</h2>
+      <p>
+        If you email <a href="/contact/">the contact address</a>, your message is handled through
+        ordinary email infrastructure and kept only as long as useful for responding. Please don't
+        send confidential legal details — as the contact page explains, no attorney-client
+        relationship exists and messages here aren't privileged.
+      </p>
+
+      <h2>Deletion — one email, done</h2>
+      <p>
+        Want off the Launch Letter list, or want any email correspondence deleted? Send the
+        request to <a href="mailto:ty@elephantrocklaw.com">ty@elephantrocklaw.com</a> from the
+        address in question and it's removed promptly, no questions, no "are you sure" funnel.
+      </p>
+
+      <h2>Children</h2>
+      <p>
+        This site is written for adults dealing with property, construction, and record questions;
+        it doesn't knowingly collect information from children under 13, and a deletion request
+        for any such data will be honored immediately.
+      </p>
+
+      <h2>Changes</h2>
+      <p>
+        If the site ever collects more than described here — new tools, new forms, a real email
+        provider — this page changes the same day, with a new effective date at the top. The
+        current version is always the one that governs.
+      </p>
+
+      <p class="fine">
+        Effective July 14, 2026. Questions about this policy: ty@elephantrocklaw.com. This page
+        describes site practices; it is not legal advice. The choice of a lawyer is an important
+        decision and should not be based solely upon advertisements.
+      </p>
+    </div>
+  </section>
+</Base>
