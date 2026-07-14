@@ -86,17 +86,24 @@ import LaunchLetter from '../components/LaunchLetter.astro';
     </div>
   </section>
 
-  <!-- NEVER BAND -->
+  <!-- QUESTIONS BAND — R1 PAA keywords, verbatim, one link per money page -->
   <section class="band-ink">
     <div class="wrap">
-      <span class="eyebrow">The Other List</span>
-      <h2>What this practice will never touch.</h2>
-      <p class="never-copy">
-        <strong>Personal injury and workers' comp</strong> — those belong with a firm that does
-        nothing else, done right. <strong>Cannabis licensing. Entertainment contracts. Tenant-side
-        evictions. Hourly billing.</strong> And hiring anybody — you'll get the lawyer whose name is
-        on the door, every time, because there won't be anybody else here.
-      </p>
+      <span class="eyebrow">Straight Answers</span>
+      <h2>The questions the Lake actually asks.</h2>
+      <p class="q-lede">Every one links to a plain-English answer with the statute attached.</p>
+      <div class="q-grid">
+        <a href="/tools/lien-deadline-calculator/">How long do I have to file a mechanic's lien in Missouri?</a>
+        <a href="/guides/lake-of-the-ozarks-dock-permits/">Do I need a permit for a dock at Lake of the Ozarks?</a>
+        <a href="/expungement/clean-slate/">Is expungement automatic in Missouri now?</a>
+        <a href="/guides/missouri-contract-for-deed/">Is a contract for deed risky in Missouri?</a>
+        <a href="/guides/contractor-not-paid-missouri/">What can a subcontractor do when a contractor doesn't pay?</a>
+        <a href="/guides/lake-of-the-ozarks-bwi/">What happens after a BWI at Lake of the Ozarks?</a>
+        <a href="/guides/lake-of-the-ozarks-short-term-rental-rules/">Can my HOA ban short-term rentals?</a>
+        <a href="/expungement/gun-rights/">Does expungement restore gun rights in Missouri?</a>
+        <a href="/guides/quiet-title-boundary-disputes/">What is a quiet title action in Missouri?</a>
+        <a href="/guides/lake-of-the-ozarks-real-estate-attorney/">Do I need a real estate attorney to buy a house in Missouri?</a>
+      </div>
     </div>
   </section>
 
@@ -198,7 +205,13 @@ import LaunchLetter from '../components/LaunchLetter.astro';
   .trust-item .k{font-family:var(--mono); font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--water-deep);}
   .trust-item .v{font-family:var(--display); font-weight:700; font-size:1.08rem; line-height:1.3; margin-top:.3rem;}
 
-  .never-copy{max-width:70ch;}
+  .q-lede{color:#CFC9BD; max-width:60ch;}
+  .q-grid{display:grid; grid-template-columns:1fr 1fr; gap:0 2.5rem; margin-top:1.3rem;}
+  .q-grid a{
+    color:#CFC9BD; font-size:.98rem; text-decoration:none; display:block;
+    padding:.6rem 0; border-bottom:1px solid #3A352E; transition:color .15s, border-color .15s;
+  }
+  .q-grid a:hover{color:#fff; border-bottom-color:var(--water);}
   .rates-copy{max-width:70ch;}
 
   .tools-grid{display:grid; grid-template-columns:1fr 1fr; gap:1.3rem; margin-top:1.8rem;}
@@ -211,5 +224,6 @@ import LaunchLetter from '../components/LaunchLetter.astro';
     .hero-grid{grid-template-columns:1fr;}
     .trust-grid{grid-template-columns:1fr; gap:1.1rem;}
     .tools-grid{grid-template-columns:1fr;}
+    .q-grid{grid-template-columns:1fr;}
   }
 </style>
