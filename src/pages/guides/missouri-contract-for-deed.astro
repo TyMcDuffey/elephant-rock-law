@@ -4,11 +4,11 @@ import Base from '../../layouts/Base.astro';
 const schema = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Contract for Deed in Missouri: The New Rules, the Old Risks, and What to Check Before You Sign',
+  headline: 'Contract for Deed in Missouri: The Law, the Risks, and What to Check Before You Sign',
   author: { '@type': 'Person', name: 'Ty McDuffey', url: 'https://tymcduffey.com' },
   datePublished: '2026-07-13',
-  dateModified: '2026-07-13',
-  about: 'Contracts for deed in Missouri under the Contract for Deed Act, RSMo 442.700 et seq.',
+  dateModified: '2026-12-22',
+  about: 'Contracts for deed in Missouri, which has no statute written for them',
 });
 
 const faqSchema = JSON.stringify({
@@ -20,7 +20,7 @@ const faqSchema = JSON.stringify({
       name: 'Is a contract for deed legal in Missouri?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Yes — but it is now regulated. The Missouri Contract for Deed Act (RSMo 442.700 and following) imposes disclosure and recording requirements on sellers, and much of the older advice online predates it.',
+        text: 'Yes. Missouri has no statute written for contracts for deed. Bills to regulate them have been filed several times, most recently in 2026 as SB 1594, the proposed Contract for Deed Act, and none has become law. The contract itself and general Missouri law control the deal.',
       },
     },
     {
@@ -28,7 +28,7 @@ const faqSchema = JSON.stringify({
       name: 'Is a contract for deed risky for the buyer?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Historically, very — the buyer pays like an owner but the seller keeps the deed, so a default late in the term or a problem on the seller side could cost the buyer everything paid. The Contract for Deed Act adds protections, but the structural risk remains and the contract terms decide most outcomes.',
+        text: 'Yes, it can be. The buyer pays like an owner but the seller keeps the deed, so a default late in the term or a problem on the seller side could cost the buyer everything paid. Missouri has no statute that sets special protections for these buyers, so the contract terms decide most outcomes.',
       },
     },
     {
@@ -36,7 +36,7 @@ const faqSchema = JSON.stringify({
       name: 'Does a contract for deed have to be recorded in Missouri?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Under the Contract for Deed Act, recording is now a required protection — an unrecorded contract leaves the buyer exposed to the seller\u2019s creditors, liens, and even a competing sale. Recording happens at the Recorder of Deeds in the county where the land sits.',
+        text: 'No Missouri statute written for contracts for deed makes the seller record one, but the buyer should make sure it is recorded. Under RSMo 442.400, an unrecorded instrument affecting real estate is valid only between the parties and people with actual notice of it, which leaves the buyer exposed to the seller\u2019s creditors, liens, and even a competing sale. Recording happens at the Recorder of Deeds in the county where the land sits.',
       },
     },
   ],
@@ -44,22 +44,28 @@ const faqSchema = JSON.stringify({
 ---
 
 <Base
-  title="Contract for Deed in Missouri: New Rules, Old Risks, and What to Check Before Signing"
-  description="Missouri now regulates contracts for deed under RSMo 442.700 et seq. — disclosure and recording rules most online advice predates. How these deals work, why buyers historically got burned, and the checklist for either side."
+  title="Contract for Deed in Missouri: The Law, the Risks, and What to Check Before Signing"
+  description="Missouri has no statute written for contracts for deed, so the contract's own terms decide most of what happens. How these deals work, why buyers get burned, and the checklist for either side."
   schema={schema}
 >
   <script type="application/ld+json" set:html={faqSchema} />
   <section>
     <div class="wrap prose">
-      <span class="eyebrow">Guide · Real Estate · Updated July 13, 2026</span>
-      <h1>Contract for deed in Missouri: the new rules and the old risks.</h1>
+      <span class="eyebrow">Guide · Real Estate · Updated December 22, 2026</span>
+      <h1>Contract for deed in Missouri: the law and the risks.</h1>
       <p class="kicker">By Ty McDuffey, J.D. · Third-generation Lake of the Ozarks</p>
 
       <p class="lede">
         A contract for deed is seller financing where the buyer pays like an owner but the seller
-        keeps the deed until the last payment clears. Missouri now regulates these deals under the
-        Contract for Deed Act (RSMo §442.700 and following) — and most of the advice you'll find
-        online was written before it existed.
+        keeps the deed until the last payment clears. Missouri has no statute written for
+        these deals, so the contract's own terms decide most of what happens when something goes
+        wrong.
+      </p>
+
+      <p>
+        <strong>Correction, December 22, 2026:</strong> An earlier version of this page described a
+        Missouri Contract for Deed Act as law. Bills to regulate these contracts have been filed
+        several times and none has become law.
       </p>
 
       <div class="callout">
@@ -71,36 +77,39 @@ const faqSchema = JSON.stringify({
 
       <h2>Is a contract for deed legal in Missouri?</h2>
       <p>
-        Yes — legal, common in rural Missouri and around the Lake, and now <strong>regulated</strong>.
-        The Contract for Deed Act layered consumer protections onto a structure that had operated
-        for generations on handshakes and boilerplate: sellers face disclosure obligations, the
-        contract belongs on record, and the buyer's position looks less like a tenant's and more
-        like a borrower's than it used to. If the article, form, or advice you're reading doesn't
-        mention the Act, it's describing the old world.
+        Yes. It is legal, and it is common in rural Missouri and around the Lake. Missouri has no
+        statute that regulates it. Lawmakers have filed bills to regulate it, including
+        HB 296 in 2011 and SB 1594, the proposed Contract for Deed Act, in 2026. None has become law. If an article, form,
+        or piece of advice tells you a Contract for Deed Act protects you, check it against the
+        <a href="https://revisor.mo.gov/main/OneChapter.aspx?chapter=442">current Chapter 442</a>,
+        where no such law appears.
       </p>
 
-      <h2>Why buyers historically got burned</h2>
+      <h2>Why buyers get burned</h2>
       <p>
         The structure front-loads the risk onto the buyer. You pay the down payment, the monthly
         installments, the taxes, the insurance, and the repairs — everything an owner pays — while
         the deed stays in the seller's name. Miss payments in year nine of a ten-year term and, under
-        the old harsh defaults, you could be treated like a tenant being evicted: everything paid,
+        a harsh default clause, you could be treated like a tenant being evicted: everything paid,
         forfeited. And the risk runs both directions in time — a seller who dies, divorces,
         gets sued, or takes a loan against the property mid-term can cloud the title you've been
         paying toward for years. An unrecorded contract makes every one of those problems worse,
         because the world has no notice you exist.
       </p>
 
-      <h2>What the Contract for Deed Act changes</h2>
+      <h2>What Missouri law says without a Contract for Deed Act</h2>
       <p>
-        The Act's core moves: <strong>disclosure</strong> — sellers must put the essential terms and
-        the property's condition on paper before signing; <strong>recording</strong> — the contract
-        goes on record at the county Recorder of Deeds, putting creditors and later buyers on notice
-        of your interest; and <strong>a fairer default framework</strong> — pushing these
-        arrangements toward being treated like the financing they actually are rather than a
-        landlord-tenant relationship with extra steps. The protections are real, but they're floors,
-        not ceilings — the contract's own terms still decide the interest rate, the balloon, the
-        cure period, and who eats the roof repair.
+        General law fills the gap. On <strong>default</strong>, the contract's own clause matters
+        most, and Missouri courts have enforced forfeiture clauses in these contracts. On
+        <strong>recording</strong>, an unrecorded instrument affecting real estate is valid only
+        between the parties and people with actual notice of it
+        (<a href="https://revisor.mo.gov/main/OneSection.aspx?section=442.400">RSMo §442.400</a>),
+        so a buyer who skips the Recorder of Deeds is exposed to the seller's creditors and later
+        buyers. On <strong>deception</strong>, the Missouri Merchandising Practices Act counts real
+        estate as merchandise
+        (<a href="https://revisor.mo.gov/main/OneSection.aspx?section=407.010">RSMo §407.010</a>).
+        The contract still decides the interest rate, the balloon, the cure period, and who eats
+        the roof repair.
       </p>
 
       <h2>The checklist before anyone signs</h2>
@@ -127,8 +136,8 @@ const faqSchema = JSON.stringify({
         </li>
       </ul>
       <p>
-        Sellers have a mirror-image list: the Act's disclosure duties, remedies drafting that will
-        survive the new framework, and the tax treatment of installment sales. Around the Lake,
+        Sellers have a mirror-image list: honest written disclosure of the property's condition,
+        remedies drafting that will hold up in court, and the tax treatment of installment sales. Around the Lake,
         add the local layer — <a href="/guides/lake-of-the-ozarks-dock-permits/">a dock permit that
         needs transferring</a> and shoreline compliance that shouldn't wait a decade for the deed.
       </p>
@@ -145,16 +154,15 @@ const faqSchema = JSON.stringify({
 
       <div class="callout oxide">
         <span class="k">Holding or considering one of these right now</span>
-        A Missouri-licensed real estate attorney can review the contract and the title today — and
-        if the deal predates the Contract for Deed Act, it's worth asking how the new framework
-        touches it. When this practice opens in 2027, contract-for-deed review will be a
+        A Missouri-licensed real estate attorney can review the contract and the title today.
+        When this practice opens in 2027, contract-for-deed review will be a
         <a href="/#rates">published flat fee</a>. The <a href="/#letter">Launch Letter</a> is one
         email when the doors open.
       </div>
 
       <p class="fine">
-        Educational content only, current as of July 13, 2026 — verify the current text of RSMo
-        §§442.700–442.746 before relying on any requirement. Not legal advice; no attorney-client
+        Educational content only, current as of December 22, 2026. Verify the current text of any
+        statute before relying on it. Not legal advice; no attorney-client
         relationship. The choice of a lawyer is an important decision and should not be based
         solely upon advertisements.
       </p>

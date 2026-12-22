@@ -38,7 +38,7 @@ forward to Gmail, free).
 
 ## Verify-before-publish (EDITOR NOTEs in-file)
 - [ ] SB 1421 enrolled text — scope in /expungement/clean-slate/ + article
-- [ ] Contract for Deed Act cites (RSMo 442.700–442.746)
+- [x] Contract for Deed Act: never became law (HB 296 in 2011 through SB 1594 in 2026); guide corrected Dec 22, 2026
 - [ ] Hamner R-1 ruling + lodging tax rates on the STR page
 - [ ] Gun-rights federal framing — your read
 - [ ] /expungement/costs/ figures vs. county schedules
